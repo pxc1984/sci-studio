@@ -1,0 +1,1198 @@
+Section ID,Section,HS4 ID,HS4,Year,Exports (USD),Share (%)
+1,Animal Products,0101,Horses,2024,3835676.0,0.001
+1,Animal Products,0102,Bovine,2024,59441100.0,0.016
+1,Animal Products,0103,Pigs,2024,35343516.0,0.009
+1,Animal Products,0104,Sheep and Goats,2024,2161678.0,0.001
+1,Animal Products,0105,Poultry,2024,11924287.0,0.003
+1,Animal Products,0106,Other Animals,2024,2283720.0,0.001
+1,Animal Products,0201,Bovine Meat,2024,24269837.0,0.006
+1,Animal Products,0202,Frozen Bovine Meat,2024,156801329.0,0.042
+1,Animal Products,0203,Pig Meat,2024,175320664.0,0.047
+1,Animal Products,0204,Sheep and Goat Meat,2024,853472.0,0.000
+1,Animal Products,0205,Horse Meat,2024,155778.0,0.000
+1,Animal Products,0206,Edible Offal,2024,49358667.0,0.013
+1,Animal Products,0207,Poultry Meat,2024,800612673.0,0.213
+1,Animal Products,0208,Other Meat,2024,9623.0,0.000
+1,Animal Products,0209,Animal Fat,2024,1797338.0,0.000
+1,Animal Products,0210,Preserved Meat,2024,2421562.0,0.001
+1,Animal Products,0301,Live Fish,2024,344844.0,0.000
+1,Animal Products,0302,Non-fillet Fresh Fish,2024,12013818.0,0.003
+1,Animal Products,0303,Non-fillet Frozen Fish,2024,2430822105.0,0.645
+1,Animal Products,0304,Fish Fillets,2024,861749530.0,0.229
+1,Animal Products,0305,Dried/Salted/Smoked/Brined Fish,2024,146314130.0,0.039
+1,Animal Products,0306,Crustaceans,2024,2106930402.0,0.559
+1,Animal Products,0307,Molluscs,2024,99864704.0,0.027
+1,Animal Products,0308,"Aquatic invertebrates, other than crustaceans and molluscs",2024,86593816.0,0.023
+1,Animal Products,0401,Milk,2024,33433327.0,0.009
+1,Animal Products,0402,Concentrated Milk,2024,58835943.0,0.016
+1,Animal Products,0403,Fermented Milk Products,2024,71949832.0,0.019
+1,Animal Products,0404,Whey and other milk products,2024,15830563.0,0.004
+1,Animal Products,0405,Butter,2024,6505239.0,0.002
+1,Animal Products,0406,Cheese,2024,116632475.0,0.031
+1,Animal Products,0407,Eggs,2024,12557354.0,0.003
+1,Animal Products,0408,Processed Egg Products,2024,1327222.0,0.000
+1,Animal Products,0409,Honey,2024,7314791.0,0.002
+1,Animal Products,0410,Other Edible Animal Products,2024,13909.0,0.000
+1,Animal Products,0501,Human Hair,2024,35692.0,0.000
+1,Animal Products,0504,Animal Organs,2024,10046817.0,0.003
+1,Animal Products,0505,Bird Feathers and Skins,2024,37292486.0,0.010
+1,Animal Products,0506,Processed Bones,2024,21412.0,0.000
+1,Animal Products,0507,Raw Bones,2024,26948834.0,0.007
+1,Animal Products,0508,Coral and Shells,2024,247279.0,0.000
+1,Animal Products,0510,Pharmaceutical Animal Products,2024,21586160.0,0.006
+1,Animal Products,0511,Other Inedible Animal Products,2024,22976821.0,0.006
+2,Vegetable Products,0601,Bulbs and Roots,2024,167905.0,0.000
+2,Vegetable Products,0602,"Other live plants, cuttings and slips; mushroom spawn",2024,4678239.0,0.001
+2,Vegetable Products,0603,Cut Flowers,2024,639087.0,0.000
+2,Vegetable Products,0604,Plant foliage,2024,727311.0,0.000
+2,Vegetable Products,0701,Potatoes,2024,15413354.0,0.004
+2,Vegetable Products,0702,Tomatoes,2024,804643.0,0.000
+2,Vegetable Products,0703,Onions,2024,9117693.0,0.002
+2,Vegetable Products,0704,Cabbages,2024,429711.0,0.000
+2,Vegetable Products,0705,Lettuce,2024,113098.0,0.000
+2,Vegetable Products,0706,Root Vegetables,2024,1238566.0,0.000
+2,Vegetable Products,0707,Cucumbers,2024,13825035.0,0.004
+2,Vegetable Products,0708,Legumes,2024,160036.0,0.000
+2,Vegetable Products,0709,Other Vegetables,2024,18953850.0,0.005
+2,Vegetable Products,0710,Frozen Vegetables,2024,10145708.0,0.003
+2,Vegetable Products,0711,Preserved Vegetables,2024,2082349.0,0.001
+2,Vegetable Products,0712,Dried Vegetables,2024,4630986.0,0.001
+2,Vegetable Products,0713,Dried Legumes,2024,1406007508.0,0.373
+2,Vegetable Products,0714,Cassava,2024,17195.0,0.000
+2,Vegetable Products,0801,"Coconuts, Brazil Nuts, and Cashews",2024,763607.0,0.000
+2,Vegetable Products,0802,Other Nuts,2024,33897448.0,0.009
+2,Vegetable Products,0803,Bananas,2024,2979362.0,0.001
+2,Vegetable Products,0804,Tropical Fruits,2024,697204.0,0.000
+2,Vegetable Products,0805,Citrus,2024,2620774.0,0.001
+2,Vegetable Products,0806,Grapes,2024,869565.0,0.000
+2,Vegetable Products,0807,Melons,2024,416835.0,0.000
+2,Vegetable Products,0808,Apples and Pears,2024,911865.0,0.000
+2,Vegetable Products,0809,Pitted Fruits,2024,254956.0,0.000
+2,Vegetable Products,0810,Other Fruits,2024,2512484.0,0.001
+2,Vegetable Products,0811,Frozen Fruits and Nuts,2024,9903184.0,0.003
+2,Vegetable Products,0812,Preserved Fruits and Nuts,2024,121237.0,0.000
+2,Vegetable Products,0813,Dried Fruits,2024,1276127.0,0.000
+2,Vegetable Products,0814,Citrus and Melon Peels,2024,14031.0,0.000
+2,Vegetable Products,0901,Coffee,2024,22008131.0,0.006
+2,Vegetable Products,0902,Tea,2024,42840468.0,0.011
+2,Vegetable Products,0903,Mate,2024,4017.0,0.000
+2,Vegetable Products,0904,Pepper,2024,3137789.0,0.001
+2,Vegetable Products,0905,Vanilla,2024,14708.0,0.000
+2,Vegetable Products,0906,Cinnamon,2024,198005.0,0.000
+2,Vegetable Products,0907,Cloves,2024,215101.0,0.000
+2,Vegetable Products,0908,"Nutmeg, mace and cardamons",2024,109663.0,0.000
+2,Vegetable Products,0909,Spice Seeds,2024,38786290.0,0.010
+2,Vegetable Products,0910,Spices,2024,2954529.0,0.001
+2,Vegetable Products,1001,Wheat,2024,9197146037.0,2.441
+2,Vegetable Products,1002,Rye,2024,19110446.0,0.005
+2,Vegetable Products,1003,Barley,2024,986776559.0,0.262
+2,Vegetable Products,1004,Oats,2024,54530627.0,0.014
+2,Vegetable Products,1005,Corn,2024,491853210.0,0.131
+2,Vegetable Products,1006,Rice,2024,11549980.0,0.003
+2,Vegetable Products,1007,Sorghum,2024,1365798.0,0.000
+2,Vegetable Products,1008,Buckwheat,2024,104947733.0,0.028
+2,Vegetable Products,1101,Wheat Flours,2024,97453231.0,0.026
+2,Vegetable Products,1102,Cereal Flours,2024,2258059.0,0.001
+2,Vegetable Products,1103,Cereal Meal and Pellets,2024,15713677.0,0.004
+2,Vegetable Products,1104,Processed Cereals,2024,97498819.0,0.026
+2,Vegetable Products,1105,Potato Flours,2024,20398125.0,0.005
+2,Vegetable Products,1106,Legume Flours,2024,544996.0,0.000
+2,Vegetable Products,1107,Malt,2024,128298428.0,0.034
+2,Vegetable Products,1108,Starches,2024,10219029.0,0.003
+2,Vegetable Products,1109,Wheat Gluten,2024,10847092.0,0.003
+2,Vegetable Products,1201,Soybeans,2024,357580457.0,0.095
+2,Vegetable Products,1202,Ground Nuts,2024,756965.0,0.000
+2,Vegetable Products,1204,Linseed,2024,471659181.0,0.125
+2,Vegetable Products,1205,Rapeseed,2024,115670069.0,0.031
+2,Vegetable Products,1206,Sunflower Seeds,2024,92431808.0,0.025
+2,Vegetable Products,1207,Other Oily Seeds,2024,52782103.0,0.014
+2,Vegetable Products,1208,Oil Seed Flower,2024,354866.0,0.000
+2,Vegetable Products,1209,Sowing Seeds,2024,12628741.0,0.003
+2,Vegetable Products,1210,Hops,2024,513071.0,0.000
+2,Vegetable Products,1211,Perfume Plants,2024,13233319.0,0.004
+2,Vegetable Products,1212,"Locust beans, seaweed, sugar beet, cane, for food",2024,2685818.0,0.001
+2,Vegetable Products,1213,Cereal Straws,2024,8426249.0,0.002
+2,Vegetable Products,1214,Forage Crops,2024,16909277.0,0.004
+2,Vegetable Products,1301,Insect Resins,2024,1537435.0,0.000
+2,Vegetable Products,1302,Vegetable Saps,2024,6344493.0,0.002
+2,Vegetable Products,1401,Vegetable Plaiting Materials,2024,447061.0,0.000
+2,Vegetable Products,1404,Other Vegetable Products,2024,18364436.0,0.005
+3,Animal and Vegetable Bi-Products,1501,Pig and Poultry Fat,2024,14418.0,0.000
+3,Animal and Vegetable Bi-Products,1502,"Bovine, Sheep, and Goat Fat",2024,1742273.0,0.000
+3,Animal and Vegetable Bi-Products,1503,Lard stearin and oils,2024,425.0,0.000
+3,Animal and Vegetable Bi-Products,1504,Fish Oil,2024,40757068.0,0.011
+3,Animal and Vegetable Bi-Products,1505,Wool Grease,2024,33969.0,0.000
+3,Animal and Vegetable Bi-Products,1506,Other Animal Fats,2024,14032.0,0.000
+3,Animal and Vegetable Bi-Products,1507,Soybean Oil,2024,479350634.0,0.127
+3,Animal and Vegetable Bi-Products,1508,Ground Nut Oil,2024,2147.0,0.000
+3,Animal and Vegetable Bi-Products,1509,Pure Olive Oil,2024,1184389.0,0.000
+3,Animal and Vegetable Bi-Products,1510,Olive Oil,2024,390140.0,0.000
+3,Animal and Vegetable Bi-Products,1511,Palm Oil,2024,10975954.0,0.003
+3,Animal and Vegetable Bi-Products,1512,Seed Oils,2024,4433338978.0,1.177
+3,Animal and Vegetable Bi-Products,1513,Coconut Oil,2024,1050813.0,0.000
+3,Animal and Vegetable Bi-Products,1514,Rapeseed Oil,2024,1158829413.0,0.308
+3,Animal and Vegetable Bi-Products,1515,Other Pure Vegetable Oils,2024,27508037.0,0.007
+3,Animal and Vegetable Bi-Products,1516,Other Vegetable Oils,2024,34454361.0,0.009
+3,Animal and Vegetable Bi-Products,1517,Margarine,2024,211705868.0,0.056
+3,Animal and Vegetable Bi-Products,1518,Inedible Fats and Oils,2024,74397310.0,0.020
+3,Animal and Vegetable Bi-Products,1520,Glycerol,2024,130606.0,0.000
+3,Animal and Vegetable Bi-Products,1521,Vegetable waxes and beeswax,2024,120508.0,0.000
+3,Animal and Vegetable Bi-Products,1522,Fat and Oil Residues,2024,815616.0,0.000
+4,Foodstuffs,1601,Sausages,2024,118984594.0,0.032
+4,Foodstuffs,1602,Other Prepared Meat,2024,81188884.0,0.022
+4,Foodstuffs,1603,Animal Extracts,2024,88821.0,0.000
+4,Foodstuffs,1604,Processed Fish,2024,68854356.0,0.018
+4,Foodstuffs,1605,Processed Crustaceans,2024,12487321.0,0.003
+4,Foodstuffs,1701,Raw Sugar,2024,548184719.0,0.146
+4,Foodstuffs,1702,Other Sugars,2024,12173184.0,0.003
+4,Foodstuffs,1703,Molasses,2024,38836373.0,0.010
+4,Foodstuffs,1704,Confectionery Sugar,2024,162629373.0,0.043
+4,Foodstuffs,1801,Cocoa Beans,2024,21481.0,0.000
+4,Foodstuffs,1802,Cocoa Shells,2024,7171.0,0.000
+4,Foodstuffs,1803,Cocoa Paste,2024,900613.0,0.000
+4,Foodstuffs,1804,Cocoa Butter,2024,1381206.0,0.000
+4,Foodstuffs,1805,Cocoa Powder,2024,4910954.0,0.001
+4,Foodstuffs,1806,Chocolate,2024,597030318.0,0.158
+4,Foodstuffs,1901,Malt Extract,2024,134309143.0,0.036
+4,Foodstuffs,1902,Pasta,2024,95903822.0,0.025
+4,Foodstuffs,1903,Tapioca,2024,2535.0,0.000
+4,Foodstuffs,1904,Prepared Cereals,2024,28916911.0,0.008
+4,Foodstuffs,1905,Baked Goods,2024,442158414.0,0.117
+4,Foodstuffs,2001,Pickled Foods,2024,13937845.0,0.004
+4,Foodstuffs,2002,Processed Tomatoes,2024,4934305.0,0.001
+4,Foodstuffs,2003,Processed Mushrooms,2024,343751.0,0.000
+4,Foodstuffs,2004,Other Frozen Vegetables,2024,13144328.0,0.003
+4,Foodstuffs,2005,Other Processed Vegetables,2024,163844139.0,0.043
+4,Foodstuffs,2006,Sugar Preserved Foods,2024,299011.0,0.000
+4,Foodstuffs,2007,Jams,2024,33888418.0,0.009
+4,Foodstuffs,2008,Other Processed Fruits and Nuts,2024,154099783.0,0.041
+4,Foodstuffs,2009,Fruit Juice,2024,41194687.0,0.011
+4,Foodstuffs,2101,Coffee and Tea Extracts,2024,156320572.0,0.041
+4,Foodstuffs,2102,Yeast,2024,61791802.0,0.016
+4,Foodstuffs,2103,Sauces and Seasonings,2024,195262491.0,0.052
+4,Foodstuffs,2104,Soups and Broths,2024,12322095.0,0.003
+4,Foodstuffs,2105,Ice Cream,2024,34639005.0,0.009
+4,Foodstuffs,2106,Other Edible Preparations,2024,253795245.0,0.067
+4,Foodstuffs,2201,Water,2024,11786565.0,0.003
+4,Foodstuffs,2202,Flavored Water,2024,205823898.0,0.055
+4,Foodstuffs,2203,Beer,2024,60153209.0,0.016
+4,Foodstuffs,2204,Wine,2024,4556513.0,0.001
+4,Foodstuffs,2205,Vermouth,2024,35619.0,0.000
+4,Foodstuffs,2206,Other Fermented Beverages,2024,4264292.0,0.001
+4,Foodstuffs,2207,Alcohol > 80% ABV,2024,34402664.0,0.009
+4,Foodstuffs,2208,Hard Liquor,2024,71293927.0,0.019
+4,Foodstuffs,2209,Vinegar,2024,1912498.0,0.001
+4,Foodstuffs,2301,Animal Meal and Pellets,2024,312397730.0,0.083
+4,Foodstuffs,2302,Bran,2024,309638045.0,0.082
+4,Foodstuffs,2303,Starch Residue,2024,260592564.0,0.069
+4,Foodstuffs,2304,Soybean Meal,2024,311515567.0,0.083
+4,Foodstuffs,2306,Other Vegetable Residues,2024,693208828.0,0.184
+4,Foodstuffs,2308,Other Vegetable Residues and Waste,2024,36030148.0,0.010
+4,Foodstuffs,2309,Animal Food,2024,274568309.0,0.073
+4,Foodstuffs,2401,Raw Tobacco,2024,20425873.0,0.005
+4,Foodstuffs,2402,Rolled Tobacco,2024,106904993.0,0.028
+4,Foodstuffs,2403,Processed Tobacco,2024,106915899.0,0.028
+5,Mineral Products,2501,Salt,2024,8293319.0,0.002
+5,Mineral Products,2502,Iron Pyrites,2024,13567995.0,0.004
+5,Mineral Products,2503,Sulphur,2024,101726488.0,0.027
+5,Mineral Products,2504,Graphite,2024,638180.0,0.000
+5,Mineral Products,2505,Sand,2024,12677076.0,0.003
+5,Mineral Products,2506,Quartz,2024,32381476.0,0.009
+5,Mineral Products,2507,Kaolin,2024,175486.0,0.000
+5,Mineral Products,2508,Clays,2024,4589761.0,0.001
+5,Mineral Products,2509,Chalk,2024,546809.0,0.000
+5,Mineral Products,2510,Calcium Phosphates,2024,201893705.0,0.054
+5,Mineral Products,2511,Barium Sulphate,2024,411735.0,0.000
+5,Mineral Products,2512,Siliceous Fossil Meals,2024,2702938.0,0.001
+5,Mineral Products,2513,Pumice,2024,299065.0,0.000
+5,Mineral Products,2514,Slate,2024,164617.0,0.000
+5,Mineral Products,2515,"Marble, Travertine and Alabaster",2024,250248.0,0.000
+5,Mineral Products,2516,Granite,2024,896866.0,0.000
+5,Mineral Products,2517,Gravel and Crushed Stone,2024,15182164.0,0.004
+5,Mineral Products,2518,Dolomite,2024,1955201.0,0.001
+5,Mineral Products,2519,Magnesium Carbonate,2024,11202384.0,0.003
+5,Mineral Products,2520,Gypsum,2024,2179635.0,0.001
+5,Mineral Products,2521,Limestone,2024,263580.0,0.000
+5,Mineral Products,2522,Quicklime,2024,11358953.0,0.003
+5,Mineral Products,2523,Cement,2024,42117219.0,0.011
+5,Mineral Products,2524,Asbestos,2024,227331864.0,0.060
+5,Mineral Products,2525,Mica,2024,1299735.0,0.000
+5,Mineral Products,2526,Soapstone,2024,320604.0,0.000
+5,Mineral Products,2528,Borax,2024,1010508.0,0.000
+5,Mineral Products,2529,Feldspar,2024,5320246.0,0.001
+5,Mineral Products,2530,Other Mineral,2024,102179398.0,0.027
+5,Mineral Products,2601,Iron Ore,2024,999986277.0,0.265
+5,Mineral Products,2602,Manganese Ore,2024,57857.0,0.000
+5,Mineral Products,2603,Copper Ore,2024,1524520821.0,0.405
+5,Mineral Products,2604,Nickel Ore,2024,320970832.0,0.085
+5,Mineral Products,2606,Aluminium Ore,2024,2.0,0.000
+5,Mineral Products,2607,Lead Ore,2024,673181771.0,0.179
+5,Mineral Products,2608,Zinc Ore,2024,448232272.0,0.119
+5,Mineral Products,2609,Tin Ores,2024,21419454.0,0.006
+5,Mineral Products,2610,Chromium Ore,2024,1474882.0,0.000
+5,Mineral Products,2611,Tungsten Ore,2024,17488180.0,0.005
+5,Mineral Products,2613,Molybdenum Ore,2024,34461.0,0.000
+5,Mineral Products,2614,Titanium Ore,2024,3000.0,0.000
+5,Mineral Products,2615,"Niobium, Tantalum, Vanadium and Zirconium Ore",2024,3751909.0,0.001
+5,Mineral Products,2616,Precious Metal Ore,2024,1992993839.0,0.529
+5,Mineral Products,2617,Other Ores,2024,11439961.0,0.003
+5,Mineral Products,2618,Granulated Slag,2024,55879.0,0.000
+5,Mineral Products,2619,Slag Dross,2024,35991109.0,0.010
+5,Mineral Products,2620,"Slag, Ash and Residues Containing Heavy Metals, not from Ferrous Metallurgy",2024,2037529.0,0.001
+5,Mineral Products,2621,Other Slag and Ash,2024,2099570.0,0.001
+5,Mineral Products,2701,"Coal, Briquettes and Similar Manufactured Solid Fuels",2024,22416209811.0,5.951
+5,Mineral Products,2702,Lignite,2024,443476215.0,0.118
+5,Mineral Products,2703,Peat,2024,21153594.0,0.006
+5,Mineral Products,2704,Coke,2024,318476030.0,0.085
+5,Mineral Products,2706,Tar from mineral fuels,2024,127793.0,0.000
+5,Mineral Products,2707,Coal Tar Oil,2024,377204673.0,0.100
+5,Mineral Products,2708,Pitch Coke,2024,8653696.0,0.002
+5,Mineral Products,2709,Crude Petroleum,2024,124195944004.0,32.969
+5,Mineral Products,2710,Refined Petroleum,2024,45871107182.0,12.177
+5,Mineral Products,2711,Petroleum Gas,2024,40646578612.0,10.790
+5,Mineral Products,2712,Petroleum Jelly,2024,3190630.0,0.001
+5,Mineral Products,2713,Petroleum Coke,2024,700130036.0,0.186
+5,Mineral Products,2714,Bitumen and asphalt,2024,346053.0,0.000
+5,Mineral Products,2715,Asphalt Mixtures,2024,34409107.0,0.009
+5,Mineral Products,2716,Electricity,2024,389549312.0,0.103
+6,Chemical Products,2801,Halogens,2024,1100103.0,0.000
+6,Chemical Products,2802,Sulfur,2024,9967.0,0.000
+6,Chemical Products,2803,Carbon,2024,677931321.0,0.180
+6,Chemical Products,2804,"Hydrogen, rare gases and other non-metals",2024,209660907.0,0.056
+6,Chemical Products,2805,"Alkali, alkaline-earth, rare-earth metals, scandium, yttrium, and mercury",2024,4206176.0,0.001
+6,Chemical Products,2806,Hydrochloric Acid,2024,3280479.0,0.001
+6,Chemical Products,2807,Sulfuric Acid,2024,81709285.0,0.022
+6,Chemical Products,2808,Nitric Acids,2024,4685287.0,0.001
+6,Chemical Products,2809,Phosphoric Acid,2024,186950.0,0.000
+6,Chemical Products,2810,Boron,2024,65263460.0,0.017
+6,Chemical Products,2811,Other Inorganic Acids,2024,7014644.0,0.002
+6,Chemical Products,2812,Halides,2024,4988546.0,0.001
+6,Chemical Products,2813,Nonmetal Sulfides,2024,6182841.0,0.002
+6,Chemical Products,2814,Ammonia,2024,318680995.0,0.085
+6,Chemical Products,2815,Sodium or Potassium Peroxides,2024,82123485.0,0.022
+6,Chemical Products,2816,Magnesium Hydroxide and Peroxide,2024,53942877.0,0.014
+6,Chemical Products,2817,Zinc Oxide and Peroxide,2024,2783797.0,0.001
+6,Chemical Products,2818,Aluminium Oxide,2024,5243694.0,0.001
+6,Chemical Products,2819,Chromium Oxides and Hydroxides,2024,33356308.0,0.009
+6,Chemical Products,2820,Manganese Oxides,2024,4803.0,0.000
+6,Chemical Products,2821,Iron Oxides and Hydroxides,2024,1102268.0,0.000
+6,Chemical Products,2822,Cobalt Oxides and Hydroxides,2024,273244.0,0.000
+6,Chemical Products,2823,Titanium Oxides,2024,147453.0,0.000
+6,Chemical Products,2824,Lead Oxides,2024,2094393.0,0.001
+6,Chemical Products,2825,Inorganic Salts,2024,142275660.0,0.038
+6,Chemical Products,2826,Fluorides,2024,10108842.0,0.003
+6,Chemical Products,2827,Chlorides,2024,14531699.0,0.004
+6,Chemical Products,2828,Hypochlorites,2024,2822806.0,0.001
+6,Chemical Products,2829,Chlorates and Perchlorates,2024,269941.0,0.000
+6,Chemical Products,2830,Sulfides,2024,115456.0,0.000
+6,Chemical Products,2831,Dithionites and Sulfoxylates,2024,4026.0,0.000
+6,Chemical Products,2832,Sulfites,2024,1523407.0,0.000
+6,Chemical Products,2833,Sulfates,2024,39164943.0,0.010
+6,Chemical Products,2834,Nitrites and Nitrates,2024,10540045.0,0.003
+6,Chemical Products,2835,Phosphinates (hypophosphites) and phosphonates (phosphites),2024,133352103.0,0.035
+6,Chemical Products,2836,Carbonates,2024,138731855.0,0.037
+6,Chemical Products,2837,Cyanides,2024,24140148.0,0.006
+6,Chemical Products,2839,Silicates,2024,2206103.0,0.001
+6,Chemical Products,2840,Borates,2024,1071032.0,0.000
+6,Chemical Products,2841,Oxometallic or Peroxometallic Acid Salts,2024,11486293.0,0.003
+6,Chemical Products,2842,Other Inorganic Acids Salts,2024,4121124.0,0.001
+6,Chemical Products,2843,Precious Metal Compounds,2024,375571.0,0.000
+6,Chemical Products,2844,Radioactive Chemicals,2024,2959221766.0,0.786
+6,Chemical Products,2845,Other Isotopes,2024,271359440.0,0.072
+6,Chemical Products,2846,Rare-Earth Metal Compounds,2024,18553927.0,0.005
+6,Chemical Products,2847,Hydrogen peroxide,2024,3339932.0,0.001
+6,Chemical Products,2849,Carbides,2024,38028561.0,0.010
+6,Chemical Products,2850,Hydrides and other anions,2024,145642.0,0.000
+6,Chemical Products,2852,"Compounds, inorganic or organic, of mercury, excluding amalgams",2024,41887.0,0.000
+6,Chemical Products,2853,Other inorganic compounds,2024,3134127.0,0.001
+6,Chemical Products,2901,Acyclic Hydrocarbons,2024,153486963.0,0.041
+6,Chemical Products,2902,Cyclic Hydrocarbons,2024,142521781.0,0.038
+6,Chemical Products,2903,Halogenated Hydrocarbons,2024,108741568.0,0.029
+6,Chemical Products,2904,"Sulfonated, Nitrated or Nitrosated Hydrocarbons",2024,52715217.0,0.014
+6,Chemical Products,2905,"Acyclic alcohol derivatives (halogenated, sulphonated, nitrated)",2024,344827024.0,0.092
+6,Chemical Products,2906,Cyclic Alcohols,2024,727167.0,0.000
+6,Chemical Products,2907,Phenols,2024,42204963.0,0.011
+6,Chemical Products,2908,Phenol Derivatives,2024,86537.0,0.000
+6,Chemical Products,2909,Ethers,2024,26047951.0,0.007
+6,Chemical Products,2910,Epoxides,2024,3680428.0,0.001
+6,Chemical Products,2911,Acetals and Hemiacetals,2024,18330.0,0.000
+6,Chemical Products,2912,"Aldehydes, cyclic polymers, and paraformaldehyde",2024,4941188.0,0.001
+6,Chemical Products,2913,Halogenated aldehyde derivatives (heading 2912),2024,3795.0,0.000
+6,Chemical Products,2914,Ketones and Quinones,2024,5666057.0,0.002
+6,Chemical Products,2915,Saturated Acyclic Monocarboxylic Acids,2024,26319400.0,0.007
+6,Chemical Products,2916,Unsaturated Acyclic Monocarboxylic Acids,2024,98970647.0,0.026
+6,Chemical Products,2917,Polycarboxylic Acids,2024,100520579.0,0.027
+6,Chemical Products,2918,Carboxylic Acids,2024,2656530.0,0.001
+6,Chemical Products,2919,Phosphoric Esters and Salts,2024,52377.0,0.000
+6,Chemical Products,2920,Other Esters,2024,6571018.0,0.002
+6,Chemical Products,2921,Amine Compounds,2024,17965434.0,0.005
+6,Chemical Products,2922,Oxygen Amino Compounds,2024,17497868.0,0.005
+6,Chemical Products,2923,Quaternary Ammonium Salts and Hydroxides,2024,7879488.0,0.002
+6,Chemical Products,2924,Carboxyamide Compounds,2024,948564.0,0.000
+6,Chemical Products,2925,Carboxyimide Compounds,2024,1389834.0,0.000
+6,Chemical Products,2926,Nitrile Compounds,2024,23244058.0,0.006
+6,Chemical Products,2927,"Diazo, Azo or Aoxy Compounds",2024,278780.0,0.000
+6,Chemical Products,2928,Hydrazine or Hydroxylamine Derivatives,2024,2479219.0,0.001
+6,Chemical Products,2929,Other Nitrogen Compounds,2024,11674636.0,0.003
+6,Chemical Products,2930,Organo-Sulfur Compounds,2024,8693855.0,0.002
+6,Chemical Products,2931,Other Organo-Inorganic Compounds,2024,12784600.0,0.003
+6,Chemical Products,2932,Oxygen Heterocyclic Compounds,2024,1032407.0,0.000
+6,Chemical Products,2933,Nitrogen Heterocyclic Compounds,2024,403127689.0,0.107
+6,Chemical Products,2934,Nucleic Acids,2024,2655472.0,0.001
+6,Chemical Products,2935,Sulfonamides,2024,160271.0,0.000
+6,Chemical Products,2936,Vitamins,2024,1324726.0,0.000
+6,Chemical Products,2937,Hormones,2024,886892.0,0.000
+6,Chemical Products,2938,Glycosides,2024,234807.0,0.000
+6,Chemical Products,2939,Vegetable Alkaloids,2024,170347.0,0.000
+6,Chemical Products,2940,Chemically Pure Sugars,2024,120809.0,0.000
+6,Chemical Products,2941,Antibiotics,2024,597087.0,0.000
+6,Chemical Products,2942,Other Organic Compounds,2024,885529.0,0.000
+6,Chemical Products,3001,Glands and Other Organs,2024,1496983.0,0.000
+6,Chemical Products,3002,"Vaccines, blood, antisera, toxins and cultures",2024,201284462.0,0.053
+6,Chemical Products,3003,Unpackaged Medicaments,2024,939228.0,0.000
+6,Chemical Products,3004,Packaged Medicaments,2024,343279539.0,0.091
+6,Chemical Products,3005,Bandages,2024,7585665.0,0.002
+6,Chemical Products,3006,Special Pharmaceuticals,2024,9856759.0,0.003
+6,Chemical Products,3101,Animal or Vegetable Fertilizers,2024,2632367.0,0.001
+6,Chemical Products,3102,Nitrogenous Fertilizers,2024,4945602939.0,1.313
+6,Chemical Products,3103,Phosphatic Fertilizers,2024,55326973.0,0.015
+6,Chemical Products,3104,Potassic Fertilizers,2024,4730495883.0,1.256
+6,Chemical Products,3105,Mixed Mineral or Chemical Fertilizers,2024,5381293475.0,1.429
+6,Chemical Products,3201,Vegetable Tanning Extracts,2024,37231.0,0.000
+6,Chemical Products,3202,Synthetic Tanning Extracts,2024,4853800.0,0.001
+6,Chemical Products,3203,Vegetable or Animal Dyes,2024,1662268.0,0.000
+6,Chemical Products,3204,Synthetic Coloring Matter,2024,7374895.0,0.002
+6,Chemical Products,3205,Lake Pigments,2024,42951.0,0.000
+6,Chemical Products,3206,Other Coloring Matter,2024,17466944.0,0.005
+6,Chemical Products,3207,Prepared Pigments,2024,5644492.0,0.001
+6,Chemical Products,3208,Nonaqueous Paints,2024,96577486.0,0.026
+6,Chemical Products,3209,Aqueous Paints,2024,29389865.0,0.008
+6,Chemical Products,3210,Other Paints,2024,1539960.0,0.000
+6,Chemical Products,3211,Prepared Paint Driers,2024,227711.0,0.000
+6,Chemical Products,3212,Nonaqueous Pigments,2024,5756563.0,0.002
+6,Chemical Products,3213,Artistry Paints,2024,7898444.0,0.002
+6,Chemical Products,3214,Glaziers Putty,2024,51819304.0,0.014
+6,Chemical Products,3215,Ink,2024,5610142.0,0.001
+6,Chemical Products,3301,Essential Oils,2024,12734095.0,0.003
+6,Chemical Products,3302,Scented Mixtures,2024,15939570.0,0.004
+6,Chemical Products,3303,Perfumes,2024,28277364.0,0.008
+6,Chemical Products,3304,Beauty Products,2024,133713603.0,0.035
+6,Chemical Products,3305,Hair Products,2024,121171176.0,0.032
+6,Chemical Products,3306,Dental Products,2024,28721182.0,0.008
+6,Chemical Products,3307,Shaving Products,2024,55459493.0,0.015
+6,Chemical Products,3401,Soap,2024,55301531.0,0.015
+6,Chemical Products,3402,Cleaning Products,2024,213674985.0,0.057
+6,Chemical Products,3403,Lubricating Products,2024,13183073.0,0.003
+6,Chemical Products,3404,Waxes,2024,19784603.0,0.005
+6,Chemical Products,3405,Polishes and Creams,2024,6131161.0,0.002
+6,Chemical Products,3406,Candles,2024,1477535.0,0.000
+6,Chemical Products,3407,Pastes and Waxes,2024,3721357.0,0.001
+6,Chemical Products,3501,Casein,2024,646898.0,0.000
+6,Chemical Products,3502,Water Soluble Proteins,2024,944650.0,0.000
+6,Chemical Products,3503,Gelatin,2024,1012754.0,0.000
+6,Chemical Products,3504,Peptones,2024,4701883.0,0.001
+6,Chemical Products,3505,Dextrins,2024,5198775.0,0.001
+6,Chemical Products,3506,Glues,2024,16517610.0,0.004
+6,Chemical Products,3507,Enzymes,2024,3967726.0,0.001
+6,Chemical Products,3601,Propellant Powders,2024,1635022.0,0.000
+6,Chemical Products,3602,Prepared Explosives,2024,66597380.0,0.018
+6,Chemical Products,3603,Detonating Fuses,2024,37071953.0,0.010
+6,Chemical Products,3604,Fireworks,2024,1385734.0,0.000
+6,Chemical Products,3605,Matches,2024,4642956.0,0.001
+6,Chemical Products,3606,Pyrophoric Alloys,2024,267347.0,0.000
+6,Chemical Products,3701,Photographic Plates,2024,1039908.0,0.000
+6,Chemical Products,3702,Photographic Film,2024,134439.0,0.000
+6,Chemical Products,3703,Photographic Paper,2024,9776.0,0.000
+6,Chemical Products,3704,Undeveloped Exposed Photographic Material,2024,4867.0,0.000
+6,Chemical Products,3705,Developed Exposed Photographic Material,2024,318.0,0.000
+6,Chemical Products,3706,"Motion-picture film, exposed and developed",2024,9.0,0.000
+6,Chemical Products,3707,Photographic Chemicals,2024,380359.0,0.000
+6,Chemical Products,3801,Artificial Graphite,2024,8798603.0,0.002
+6,Chemical Products,3802,Activated Carbon,2024,4517518.0,0.001
+6,Chemical Products,3803,Tall Oil,2024,6089483.0,0.002
+6,Chemical Products,3804,Wood Pulp Lyes,2024,40101103.0,0.011
+6,Chemical Products,3805,Turpentine,2024,3792592.0,0.001
+6,Chemical Products,3806,Rosin,2024,1605400.0,0.000
+6,Chemical Products,3807,"Wood Tar, Oils and Pitch",2024,810837.0,0.000
+6,Chemical Products,3808,Pesticides,2024,124713039.0,0.033
+6,Chemical Products,3809,Dyeing Finishing Agents,2024,1504622.0,0.000
+6,Chemical Products,3810,Metal Pickling Preparations,2024,1770022.0,0.000
+6,Chemical Products,3811,Antiknock,2024,24583922.0,0.007
+6,Chemical Products,3812,Prepared Rubber Accelerators,2024,4925120.0,0.001
+6,Chemical Products,3813,Fire Extinguishers Preparations,2024,2047822.0,0.001
+6,Chemical Products,3814,Organic Composite Solvents,2024,31521401.0,0.008
+6,Chemical Products,3815,Reaction and Catalytic Products,2024,57330622.0,0.015
+6,Chemical Products,3816,Refractory Cements,2024,9506949.0,0.003
+6,Chemical Products,3817,Alkylbenzenes and Alkylnaphthalenes,2024,12478932.0,0.003
+6,Chemical Products,3818,Disc Chemicals for Electronics,2024,4944963.0,0.001
+6,Chemical Products,3819,Hydraulic Brake Fluid,2024,8516075.0,0.002
+6,Chemical Products,3820,Antifreeze,2024,40129390.0,0.011
+6,Chemical Products,3821,Micro-Organism Culture Preparations,2024,867728.0,0.000
+6,Chemical Products,3822,Laboratory Reagents,2024,32189805.0,0.009
+6,Chemical Products,3823,"Industrial Fatty Acids, Oils and Alcohols",2024,27696400.0,0.007
+6,Chemical Products,3824,Prepr binder for foundry,2024,89591683.0,0.024
+6,Chemical Products,3825,Residual products of the chemical or allied industries,2024,58790.0,0.000
+6,Chemical Products,3826,Biodiesel and mixtures thereof,2024,23209.0,0.000
+7,Plastics and Rubbers,3901,Ethylene Polymers,2024,575426452.0,0.153
+7,Plastics and Rubbers,3902,Propylene Polymers,2024,500414998.0,0.133
+7,Plastics and Rubbers,3903,Styrene Polymers,2024,55429712.0,0.015
+7,Plastics and Rubbers,3904,Vinyl Chloride Polymers,2024,121083776.0,0.032
+7,Plastics and Rubbers,3905,Other Vinyl Polymers,2024,33260994.0,0.009
+7,Plastics and Rubbers,3906,Acrylic Polymers,2024,31342648.0,0.008
+7,Plastics and Rubbers,3907,Polyacetals,2024,38659919.0,0.010
+7,Plastics and Rubbers,3908,Polyamides,2024,133677282.0,0.035
+7,Plastics and Rubbers,3909,Amino-resins,2024,39078653.0,0.010
+7,Plastics and Rubbers,3910,Silicone,2024,9270626.0,0.002
+7,Plastics and Rubbers,3911,Petroleum Resins,2024,12059653.0,0.003
+7,Plastics and Rubbers,3912,Cellulose,2024,3674294.0,0.001
+7,Plastics and Rubbers,3913,Natural Polymers,2024,1070343.0,0.000
+7,Plastics and Rubbers,3914,Polymer Ion-Exchangers,2024,4837697.0,0.001
+7,Plastics and Rubbers,3915,Scrap Plastic,2024,1471253.0,0.000
+7,Plastics and Rubbers,3916,Monofilament,2024,42416147.0,0.011
+7,Plastics and Rubbers,3917,Plastic Pipes,2024,114783816.0,0.030
+7,Plastics and Rubbers,3918,Plastic Floor Coverings,2024,45124695.0,0.012
+7,Plastics and Rubbers,3919,Self-adhesive Plastics,2024,24932934.0,0.007
+7,Plastics and Rubbers,3920,Raw Plastic Sheeting,2024,127469666.0,0.034
+7,Plastics and Rubbers,3921,Other Plastic Sheetings,2024,126959384.0,0.034
+7,Plastics and Rubbers,3922,Plastic Wash Basins,2024,16810999.0,0.004
+7,Plastics and Rubbers,3923,Plastic Lids,2024,130624187.0,0.035
+7,Plastics and Rubbers,3924,Plastic Housewares,2024,33311988.0,0.009
+7,Plastics and Rubbers,3925,Plastic Building Materials,2024,71265125.0,0.019
+7,Plastics and Rubbers,3926,Other Plastic Products,2024,253856099.0,0.067
+7,Plastics and Rubbers,4001,Rubber,2024,4510305.0,0.001
+7,Plastics and Rubbers,4002,Synthetic Rubber,2024,1564227053.0,0.415
+7,Plastics and Rubbers,4003,Reclaimed Rubber,2024,578417.0,0.000
+7,Plastics and Rubbers,4004,Scrap Rubber,2024,1610435.0,0.000
+7,Plastics and Rubbers,4005,Compounded Unvulcanised Rubber,2024,13990739.0,0.004
+7,Plastics and Rubbers,4006,Unvulcanised Rubber Products,2024,521201.0,0.000
+7,Plastics and Rubbers,4007,Rubber Thread,2024,38347.0,0.000
+7,Plastics and Rubbers,4008,Rubber Sheets,2024,10375418.0,0.003
+7,Plastics and Rubbers,4009,Rubber Pipes,2024,24276945.0,0.006
+7,Plastics and Rubbers,4010,Rubber Belting,2024,30405175.0,0.008
+7,Plastics and Rubbers,4011,Rubber Tires,2024,152296396.0,0.040
+7,Plastics and Rubbers,4012,Used Rubber Tires,2024,1155177.0,0.000
+7,Plastics and Rubbers,4013,Rubber Inner Tubes,2024,1709128.0,0.000
+7,Plastics and Rubbers,4014,Pharmaceutical Rubber Products,2024,4311555.0,0.001
+7,Plastics and Rubbers,4015,Rubber Apparel,2024,2431529.0,0.001
+7,Plastics and Rubbers,4016,Other Rubber Products,2024,43110001.0,0.011
+7,Plastics and Rubbers,4017,Hard Rubber,2024,280790.0,0.000
+8,Animal Hides,4101,Equine and Bovine Hides,2024,403386.0,0.000
+8,Animal Hides,4102,Sheep Hides,2024,29320.0,0.000
+8,Animal Hides,4103,Other Hides and Skins,2024,20969.0,0.000
+8,Animal Hides,4104,Tanned Equine and Bovine Hides,2024,12006478.0,0.003
+8,Animal Hides,4105,Tanned Sheep Hides,2024,90.0,0.000
+8,Animal Hides,4106,Tanned Goat Hides,2024,2718.0,0.000
+8,Animal Hides,4107,Leather of Other Animals,2024,6243527.0,0.002
+8,Animal Hides,4112,Leather further prepared after tanning or crusting of sheep or lamb,2024,11570.0,0.000
+8,Animal Hides,4113,Leather further prepared after tanning or crusting of animals (other than ovine),2024,88324.0,0.000
+8,Animal Hides,4115,Composition leather with a basis of leather or leather fibre,2024,24642.0,0.000
+8,Animal Hides,4201,Saddlery,2024,615354.0,0.000
+8,Animal Hides,4202,Trunks and Cases,2024,24708392.0,0.007
+8,Animal Hides,4203,Leather Apparel,2024,2864900.0,0.001
+8,Animal Hides,4205,Other Leather Articles,2024,220926.0,0.000
+8,Animal Hides,4301,Raw Furskins,2024,50413058.0,0.013
+8,Animal Hides,4302,Tanned Furskins,2024,13295774.0,0.004
+8,Animal Hides,4303,Furskin Apparel,2024,698140.0,0.000
+8,Animal Hides,4304,Artificial Fur,2024,363488.0,0.000
+9,Wood Products,4401,Fuel Wood,2024,96298837.0,0.026
+9,Wood Products,4402,Wood Charcoal,2024,9078992.0,0.002
+9,Wood Products,4403,Rough Wood,2024,207068846.0,0.055
+9,Wood Products,4404,Wood Stakes,2024,4343465.0,0.001
+9,Wood Products,4405,Wood Wool,2024,47751.0,0.000
+9,Wood Products,4406,Railroad Ties,2024,8289203.0,0.002
+9,Wood Products,4407,Sawn Wood,2024,3569756792.0,0.948
+9,Wood Products,4408,Veneer Sheets,2024,189476249.0,0.050
+9,Wood Products,4409,Shaped Wood,2024,68040281.0,0.018
+9,Wood Products,4410,Particle Board,2024,352934443.0,0.094
+9,Wood Products,4411,Wood Fiberboard,2024,262087964.0,0.070
+9,Wood Products,4412,Plywood,2024,730945701.0,0.194
+9,Wood Products,4413,Densified Wood,2024,11228320.0,0.003
+9,Wood Products,4414,Wood Frames,2024,136144.0,0.000
+9,Wood Products,4415,Wood Crates,2024,4109945.0,0.001
+9,Wood Products,4416,Wood Barrels,2024,351310.0,0.000
+9,Wood Products,4417,Wooden Tool Handles,2024,1032455.0,0.000
+9,Wood Products,4418,Wood Carpentry,2024,158185761.0,0.042
+9,Wood Products,4419,Wood Kitchenware,2024,15734124.0,0.004
+9,Wood Products,4420,Wood Ornaments,2024,1021379.0,0.000
+9,Wood Products,4421,Other Wood Articles,2024,48515065.0,0.013
+9,Wood Products,4501,Raw Cork,2024,1031.0,0.000
+9,Wood Products,4503,Natural Cork Articles,2024,80100.0,0.000
+9,Wood Products,4504,Agglomerated Cork,2024,808836.0,0.000
+9,Wood Products,4601,Plaiting Products,2024,116735.0,0.000
+9,Wood Products,4602,Basketwork,2024,729179.0,0.000
+10,Paper Goods,4701,Mechanical Wood Pulp,2024,1325417.0,0.000
+10,Paper Goods,4703,Sulfate Chemical Woodpulp,2024,1172004824.0,0.311
+10,Paper Goods,4704,Sulfite Chemical Woodpulp,2024,2755512.0,0.001
+10,Paper Goods,4705,Semi chemical Woodpulp,2024,53118312.0,0.014
+10,Paper Goods,4706,Recovered Paper Pulp,2024,3146337.0,0.001
+10,Paper Goods,4707,Recovered Paper,2024,16651601.0,0.004
+10,Paper Goods,4801,Newsprint,2024,347239266.0,0.092
+10,Paper Goods,4802,Uncoated Paper,2024,298682856.0,0.079
+10,Paper Goods,4803,Tissue,2024,17300162.0,0.005
+10,Paper Goods,4804,Kraft Paper,2024,538185296.0,0.143
+10,Paper Goods,4805,Other Uncoated Paper,2024,308750349.0,0.082
+10,Paper Goods,4806,Vegetable Parchment,2024,12503938.0,0.003
+10,Paper Goods,4807,Composite Paper,2024,922394.0,0.000
+10,Paper Goods,4808,Corrugated Paper,2024,3583571.0,0.001
+10,Paper Goods,4809,Carbon Paper,2024,304023.0,0.000
+10,Paper Goods,4810,Kaolin Coated Paper,2024,8886438.0,0.002
+10,Paper Goods,4811,Cellulose Fibers Paper,2024,22901214.0,0.006
+10,Paper Goods,4812,Paper Pulp Filter Blocks,2024,259472.0,0.000
+10,Paper Goods,4813,Cigarette Paper,2024,4277033.0,0.001
+10,Paper Goods,4814,Wallpaper,2024,78180995.0,0.021
+10,Paper Goods,4816,Other Carbon Paper,2024,825991.0,0.000
+10,Paper Goods,4817,Letter Stock,2024,1239701.0,0.000
+10,Paper Goods,4818,Toilet Paper,2024,64140976.0,0.017
+10,Paper Goods,4819,Paper Containers,2024,51911797.0,0.014
+10,Paper Goods,4820,Paper Notebooks,2024,24287837.0,0.006
+10,Paper Goods,4821,Paper Labels,2024,16291770.0,0.004
+10,Paper Goods,4822,Paper Spools,2024,564480.0,0.000
+10,Paper Goods,4823,Shaped Paper,2024,19768989.0,0.005
+10,Paper Goods,4901,Brochures,2024,51237889.0,0.014
+10,Paper Goods,4902,Newspapers,2024,3344423.0,0.001
+10,Paper Goods,4903,Children's Picture Books,2024,2600296.0,0.001
+10,Paper Goods,4904,Sheet Music,2024,127897.0,0.000
+10,Paper Goods,4905,Maps,2024,176952.0,0.000
+10,Paper Goods,4906,Architectural Plans,2024,3008367.0,0.001
+10,Paper Goods,4907,Documents of title (bonds etc) and unused stamps,2024,4333975.0,0.001
+10,Paper Goods,4908,Decals,2024,206127.0,0.000
+10,Paper Goods,4909,Postcards,2024,332017.0,0.000
+10,Paper Goods,4910,Calendars,2024,449951.0,0.000
+10,Paper Goods,4911,Other Printed Material,2024,71381723.0,0.019
+11,Textiles,5005,Silk Waste Yarn,2024,107968.0,0.000
+11,Textiles,5006,Retail Silk Yarn,2024,272.0,0.000
+11,Textiles,5007,Silk Fabrics,2024,299.0,0.000
+11,Textiles,5101,Wool,2024,3791779.0,0.001
+11,Textiles,5102,Animal Hair,2024,167993.0,0.000
+11,Textiles,5103,Wool or Animal Hair Waste,2024,167508.0,0.000
+11,Textiles,5104,Garnetted Wool or Animal Hair,2024,30.0,0.000
+11,Textiles,5105,Prepared Wool or Animal Hair,2024,73674.0,0.000
+11,Textiles,5106,Non-Retail Carded Wool Yarn,2024,178865.0,0.000
+11,Textiles,5109,Retail Wool or Animal Hair Yarn,2024,174096.0,0.000
+11,Textiles,5110,Horsehair Yarn,2024,1599.0,0.000
+11,Textiles,5111,Carded Wool or Animal Hair Fabric,2024,410834.0,0.000
+11,Textiles,5112,Combed Wool or Animal Hair Fabric,2024,224924.0,0.000
+11,Textiles,5113,Horsehair Fabric,2024,75338.0,0.000
+11,Textiles,5201,Raw Cotton,2024,119.0,0.000
+11,Textiles,5203,Prepared Cotton,2024,1410583.0,0.000
+11,Textiles,5204,Cotton Sewing Thread,2024,25704.0,0.000
+11,Textiles,5205,Non-Retail Pure Cotton Yarn,2024,2710734.0,0.001
+11,Textiles,5206,Non-Retail Mixed Cotton Yarn,2024,137916.0,0.000
+11,Textiles,5207,Retail Cotton Yarn,2024,66468.0,0.000
+11,Textiles,5208,Light Pure Woven Cotton,2024,6027449.0,0.002
+11,Textiles,5209,Heavy Pure Woven Cotton,2024,2482456.0,0.001
+11,Textiles,5210,Light Mixed Woven Cotton,2024,81420.0,0.000
+11,Textiles,5211,Heavy Mixed Woven Cotton,2024,2665474.0,0.001
+11,Textiles,5212,Other Cotton Fabrics,2024,339634.0,0.000
+11,Textiles,5301,Flax Fibers,2024,23781937.0,0.006
+11,Textiles,5302,Hemp Fibers,2024,827450.0,0.000
+11,Textiles,5303,Jute and Other Textile Fibers,2024,9356.0,0.000
+11,Textiles,5305,Coconut and Other Vegetable Fibers,2024,549.0,0.000
+11,Textiles,5306,Flax Yarn,2024,639694.0,0.000
+11,Textiles,5307,Jute Yarn,2024,45362.0,0.000
+11,Textiles,5308,Other Vegetable Fibers Yarn,2024,1386.0,0.000
+11,Textiles,5309,Flax Woven Fabric,2024,703042.0,0.000
+11,Textiles,5310,Jute Woven Fabric,2024,222834.0,0.000
+11,Textiles,5311,Other Vegetable Fibers Fabric,2024,25990.0,0.000
+11,Textiles,5401,Artificial Filament Sewing Thread,2024,643492.0,0.000
+11,Textiles,5402,Non-Retail Synthetic Filament Yarn,2024,8216623.0,0.002
+11,Textiles,5403,Non-Retail Artificial Filament Yarn,2024,85806.0,0.000
+11,Textiles,5404,Synthetic Monofilament,2024,128175.0,0.000
+11,Textiles,5405,Artificial Monofilament,2024,22.0,0.000
+11,Textiles,5406,Retail Artificial Filament Yarn,2024,7072.0,0.000
+11,Textiles,5407,Synthetic Filament Yarn Woven Fabric,2024,5697630.0,0.002
+11,Textiles,5408,Artificial Filament Yarn Woven Fabric,2024,33325.0,0.000
+11,Textiles,5501,Synthetic Filament Tow,2024,2970.0,0.000
+11,Textiles,5502,Artificial Filament Tow,2024,5848383.0,0.002
+11,Textiles,5503,Unprocessed Synthetic Staple Fibers,2024,2510015.0,0.001
+11,Textiles,5505,Artificial Fibers Waste,2024,997210.0,0.000
+11,Textiles,5506,Processed Synthetic Staple Fibers,2024,354158.0,0.000
+11,Textiles,5508,Non-Retail Artificial Staple Fibers Sewing Thread,2024,207287.0,0.000
+11,Textiles,5509,Non-Retail Synthetic Staple Fibers Yarn,2024,220720.0,0.000
+11,Textiles,5510,Non-Retail Artificial Staple Fibers Yarn,2024,390.0,0.000
+11,Textiles,5511,Retail Artificial Staple Fibers Yarn,2024,461977.0,0.000
+11,Textiles,5512,Synthetic Fabrics,2024,3514310.0,0.001
+11,Textiles,5513,Light Synthetic Cotton Fabrics,2024,257060.0,0.000
+11,Textiles,5514,Heavy Synthetic Cotton Fabrics,2024,3026486.0,0.001
+11,Textiles,5515,Other Synthetic Fabrics,2024,1311573.0,0.000
+11,Textiles,5516,Woven Fabric of Synthetic Staple Fibers,2024,336863.0,0.000
+11,Textiles,5601,Wadding,2024,25027746.0,0.007
+11,Textiles,5602,Felt,2024,1354966.0,0.000
+11,Textiles,5603,Non-woven Textiles,2024,29397319.0,0.008
+11,Textiles,5604,Rubber Textiles,2024,299789.0,0.000
+11,Textiles,5605,Metallic Yarn,2024,402.0,0.000
+11,Textiles,5606,Gimp Yarn,2024,29556.0,0.000
+11,Textiles,5607,Twine and Rope,2024,7597430.0,0.002
+11,Textiles,5608,"Twine, cordage or rope; knotted netting, made up fishing nets and other made up nets, of textile materials",2024,7214015.0,0.002
+11,Textiles,5609,Other Articles of Twine and Rope,2024,688896.0,0.000
+11,Textiles,5701,Knotted Carpets,2024,64724.0,0.000
+11,Textiles,5702,Hand-Woven Rugs,2024,969423.0,0.000
+11,Textiles,5703,Tufted Carpets,2024,4527800.0,0.001
+11,Textiles,5704,Felt Carpets,2024,204798.0,0.000
+11,Textiles,5705,Other Carpets,2024,1199620.0,0.000
+11,Textiles,5801,Woven Fabrics,2024,1655826.0,0.000
+11,Textiles,5802,Terry Fabric,2024,14349.0,0.000
+11,Textiles,5803,Gauze,2024,50.0,0.000
+11,Textiles,5804,Tulles and Net Fabric,2024,84827.0,0.000
+11,Textiles,5805,Hand-Woven Tapestries,2024,1847.0,0.000
+11,Textiles,5806,Narrow Woven Fabric,2024,1483911.0,0.000
+11,Textiles,5807,Labels,2024,520349.0,0.000
+11,Textiles,5808,Ornamental Trimmings,2024,51083.0,0.000
+11,Textiles,5809,Metallic Fabric,2024,688.0,0.000
+11,Textiles,5810,Embroidery,2024,28068.0,0.000
+11,Textiles,5811,Quilted Textiles,2024,358323.0,0.000
+11,Textiles,5901,Gum Coated Textile Fabric,2024,186523.0,0.000
+11,Textiles,5902,Polyamide Fabric,2024,2355952.0,0.001
+11,Textiles,5903,Plastic Coated Textile Fabric,2024,11506803.0,0.003
+11,Textiles,5904,Linoleum,2024,28938082.0,0.008
+11,Textiles,5905,Textile Wall Coverings,2024,8432.0,0.000
+11,Textiles,5906,Rubber Textile Fabric,2024,2443088.0,0.001
+11,Textiles,5907,Coated Textile Fabric,2024,560653.0,0.000
+11,Textiles,5908,Textile Wicks,2024,19859.0,0.000
+11,Textiles,5909,Hose Piping Textiles,2024,2609868.0,0.001
+11,Textiles,5910,Conveyor Belt Textiles,2024,249038.0,0.000
+11,Textiles,5911,Textiles for technical uses,2024,8335694.0,0.002
+11,Textiles,6001,Pile Fabric,2024,1397213.0,0.000
+11,Textiles,6002,Light Rubberized Knitted Fabric,2024,112039.0,0.000
+11,Textiles,6003,Knitted or crocheted fabrics of a width not exceeding 30 cm,2024,435556.0,0.000
+11,Textiles,6004,Knitted or crocheted fabrics of a width exceeding 30 cm,2024,505616.0,0.000
+11,Textiles,6005,Warp knit fabrics (including those made on galloon knitting machines),2024,1187689.0,0.000
+11,Textiles,6006,Other knitted or crocheted fabrics.,2024,4288938.0,0.001
+11,Textiles,6101,Knit Men's Coats,2024,4674683.0,0.001
+11,Textiles,6102,Knit Women's Coats,2024,1383549.0,0.000
+11,Textiles,6103,Knit Men's Suits,2024,19421951.0,0.005
+11,Textiles,6104,Knit Women's Suits,2024,31953762.0,0.008
+11,Textiles,6105,Knit Men's Shirts,2024,1289966.0,0.000
+11,Textiles,6106,Knit Women's Shirts,2024,3469163.0,0.001
+11,Textiles,6107,Knit Men's Undergarments,2024,9896940.0,0.003
+11,Textiles,6108,Knit Women's Undergarments,2024,4355255.0,0.001
+11,Textiles,6109,Knit T-shirts,2024,15535898.0,0.004
+11,Textiles,6110,Knit Sweaters,2024,19552317.0,0.005
+11,Textiles,6111,Knit Babies' Garments,2024,12241908.0,0.003
+11,Textiles,6112,Knit Active Wear,2024,2734147.0,0.001
+11,Textiles,6113,Garments of Impregnated Fabric,2024,337108.0,0.000
+11,Textiles,6114,Other Knit Garments,2024,221945835.0,0.059
+11,Textiles,6115,Knit Socks and Hosiery,2024,15186294.0,0.004
+11,Textiles,6116,Knit Gloves,2024,5181666.0,0.001
+11,Textiles,6117,Other Knit Clothing Accessories,2024,3117175.0,0.001
+11,Textiles,6201,Non-Knit Men's Coats,2024,14846342.0,0.004
+11,Textiles,6202,Non-Knit Women's Coats,2024,10285878.0,0.003
+11,Textiles,6203,Non-Knit Men's Suits,2024,23308692.0,0.006
+11,Textiles,6204,Non-Knit Women's Suits,2024,25495754.0,0.007
+11,Textiles,6205,Non-Knit Men's Shirts,2024,3824481.0,0.001
+11,Textiles,6206,Non-Knit Women's Shirts,2024,7535075.0,0.002
+11,Textiles,6207,Non-Knit Men's Undergarments,2024,476525.0,0.000
+11,Textiles,6208,Non-Knit Women's Undergarments,2024,6924325.0,0.002
+11,Textiles,6209,Non-Knit Babies' Garments,2024,5294388.0,0.001
+11,Textiles,6210,Felt or Coated Fabric Garments,2024,7551399.0,0.002
+11,Textiles,6211,Non-Knit Active Wear,2024,19250352.0,0.005
+11,Textiles,6212,Other Women's Undergarments,2024,21607168.0,0.006
+11,Textiles,6213,Handkerchiefs,2024,2419845.0,0.001
+11,Textiles,6214,Scarves,2024,285706.0,0.000
+11,Textiles,6215,Neck Ties,2024,63204.0,0.000
+11,Textiles,6216,Non-Knit Gloves,2024,1398219.0,0.000
+11,Textiles,6217,Other Non-Knit Clothing Accessories,2024,3537620.0,0.001
+11,Textiles,6301,Blankets,2024,1928722.0,0.001
+11,Textiles,6302,House Linens,2024,254186309.0,0.067
+11,Textiles,6303,Window Dressings,2024,4818740.0,0.001
+11,Textiles,6304,Bedspreads,2024,1224421.0,0.000
+11,Textiles,6305,Packing Bags,2024,16718890.0,0.004
+11,Textiles,6306,"Awnings, Tents, and Sails",2024,2995487.0,0.001
+11,Textiles,6307,Other Cloth Articles,2024,38977944.0,0.010
+11,Textiles,6308,Packaged Sewing Sets,2024,137035.0,0.000
+11,Textiles,6309,Used Clothing,2024,1507193.0,0.000
+11,Textiles,6310,Textile Scraps,2024,85473.0,0.000
+12,Footwear and Headwear,6401,Waterproof Footwear,2024,5597039.0,0.001
+12,Footwear and Headwear,6402,Rubber Footwear,2024,21035039.0,0.006
+12,Footwear and Headwear,6403,Leather Footwear,2024,30446020.0,0.008
+12,Footwear and Headwear,6404,Textile Footwear,2024,25680867.0,0.007
+12,Footwear and Headwear,6405,Other Footwear,2024,7983901.0,0.002
+12,Footwear and Headwear,6406,Footwear Parts,2024,1779862.0,0.000
+12,Footwear and Headwear,6501,Hat Forms,2024,343.0,0.000
+12,Footwear and Headwear,6502,Hat Shapes,2024,49.0,0.000
+12,Footwear and Headwear,6504,Hats,2024,129035.0,0.000
+12,Footwear and Headwear,6505,Knitted Hats,2024,5495506.0,0.001
+12,Footwear and Headwear,6506,Other Headwear,2024,3578226.0,0.001
+12,Footwear and Headwear,6507,Headbands and Linings,2024,47572.0,0.000
+12,Footwear and Headwear,6601,Umbrellas,2024,596568.0,0.000
+12,Footwear and Headwear,6602,Walking Sticks,2024,165179.0,0.000
+12,Footwear and Headwear,6603,Umbrella and Walking Stick Accessories,2024,1533.0,0.000
+12,Footwear and Headwear,6701,Bird Skins and Feathers,2024,52486.0,0.000
+12,Footwear and Headwear,6702,Artificial Vegetation,2024,2275752.0,0.001
+12,Footwear and Headwear,6703,Processed Hair,2024,1875786.0,0.000
+12,Footwear and Headwear,6704,Fake Hair,2024,2127479.0,0.001
+13,Stone And Glass,6801,Curbstones,2024,48605.0,0.000
+13,Stone And Glass,6802,Building Stone,2024,4014111.0,0.001
+13,Stone And Glass,6803,Worked Slate,2024,478504.0,0.000
+13,Stone And Glass,6804,Milling Stones,2024,12828023.0,0.003
+13,Stone And Glass,6805,Abrasive Powder,2024,5181007.0,0.001
+13,Stone And Glass,6806,Rock Wool,2024,85596397.0,0.023
+13,Stone And Glass,6807,Asphalt,2024,81663145.0,0.022
+13,Stone And Glass,6808,Vegetable Fiber,2024,5431669.0,0.001
+13,Stone And Glass,6809,Plaster Articles,2024,10739619.0,0.003
+13,Stone And Glass,6810,Cement Articles,2024,110152314.0,0.029
+13,Stone And Glass,6811,Asbestos Cement Articles,2024,17749259.0,0.005
+13,Stone And Glass,6812,Asbestos Fibres,2024,6564837.0,0.002
+13,Stone And Glass,6813,Friction Material,2024,1698350.0,0.000
+13,Stone And Glass,6814,Processed Mica,2024,2809776.0,0.001
+13,Stone And Glass,6815,Other Stone Articles,2024,19868606.0,0.005
+13,Stone And Glass,6901,Bricks,2024,1111067.0,0.000
+13,Stone And Glass,6902,Refractory Bricks,2024,45774316.0,0.012
+13,Stone And Glass,6903,Refractory Ceramics,2024,2288859.0,0.001
+13,Stone And Glass,6904,Ceramic Bricks,2024,23127879.0,0.006
+13,Stone And Glass,6905,Roofing Tiles,2024,24408.0,0.000
+13,Stone And Glass,6906,Ceramic Pipes,2024,156421.0,0.000
+13,Stone And Glass,6907,Unglazed Ceramics,2024,64434733.0,0.017
+13,Stone And Glass,6909,Laboratory Ceramic Ware,2024,1525322.0,0.000
+13,Stone And Glass,6910,Bathroom Ceramics,2024,24012951.0,0.006
+13,Stone And Glass,6911,Porcelain Tableware,2024,8642985.0,0.002
+13,Stone And Glass,6912,Ceramic Tableware,2024,6793605.0,0.002
+13,Stone And Glass,6913,Ornamental Ceramics,2024,637184.0,0.000
+13,Stone And Glass,6914,Other Ceramic Articles,2024,5086707.0,0.001
+13,Stone And Glass,7001,Glass Scraps,2024,4704.0,0.000
+13,Stone And Glass,7002,Glass Balls,2024,247097.0,0.000
+13,Stone And Glass,7003,Cast or Rolled Glass,2024,2010641.0,0.001
+13,Stone And Glass,7004,Blown Glass,2024,1913325.0,0.001
+13,Stone And Glass,7005,Float Glass,2024,57603922.0,0.015
+13,Stone And Glass,7006,Glass with Edge Workings,2024,854245.0,0.000
+13,Stone And Glass,7007,Safety Glass,2024,9860361.0,0.003
+13,Stone And Glass,7008,Insulating Glass,2024,3415521.0,0.001
+13,Stone And Glass,7009,Glass Mirrors,2024,18308084.0,0.005
+13,Stone And Glass,7010,Glass Bottles,2024,139125460.0,0.037
+13,Stone And Glass,7011,Glass Bulbs,2024,813902.0,0.000
+13,Stone And Glass,7013,Interior Decorative Glassware,2024,20704155.0,0.005
+13,Stone And Glass,7014,Signaling Glassware,2024,3056537.0,0.001
+13,Stone And Glass,7015,Eyewear and Clock Glass,2024,15123.0,0.000
+13,Stone And Glass,7016,Glass Bricks,2024,803398.0,0.000
+13,Stone And Glass,7017,Laboratory Glassware,2024,1506132.0,0.000
+13,Stone And Glass,7018,Glass Beads,2024,12541850.0,0.003
+13,Stone And Glass,7019,Glass Fibers,2024,43478284.0,0.012
+13,Stone And Glass,7020,Other Glass Articles,2024,5913761.0,0.002
+14,Precious Metals,7101,Pearls,2024,63640.0,0.000
+14,Precious Metals,7102,Diamonds,2024,1735264759.0,0.461
+14,Precious Metals,7103,Precious Stones,2024,24214487.0,0.006
+14,Precious Metals,7104,Synthetic Reconstructed Jewellery Stones,2024,36625017.0,0.010
+14,Precious Metals,7105,Precious Stone Dust,2024,536161.0,0.000
+14,Precious Metals,7106,Silver,2024,587921066.0,0.156
+14,Precious Metals,7108,Gold,2024,12311806271.0,3.268
+14,Precious Metals,7109,Gold Clad Metals,2024,861.0,0.000
+14,Precious Metals,7110,Platinum,2024,3975776957.0,1.055
+14,Precious Metals,7112,Precious Metal Scraps,2024,609875.0,0.000
+14,Precious Metals,7113,Jewellery,2024,101110960.0,0.027
+14,Precious Metals,7114,Metal-Clad Products,2024,186248.0,0.000
+14,Precious Metals,7115,Other Precious Metal Products,2024,22480563.0,0.006
+14,Precious Metals,7116,Pearl Products,2024,410872.0,0.000
+14,Precious Metals,7117,Imitation Jewellery,2024,15840841.0,0.004
+14,Precious Metals,7118,Coin,2024,5493579.0,0.001
+15,Metals,7201,Pig Iron,2024,960097162.0,0.255
+15,Metals,7202,Ferroalloys,2024,574153661.0,0.152
+15,Metals,7203,Iron Reductions,2024,875470195.0,0.232
+15,Metals,7204,Scrap Iron,2024,377994051.0,0.100
+15,Metals,7205,Iron Powder,2024,3638495.0,0.001
+15,Metals,7206,Iron Ingots,2024,71169.0,0.000
+15,Metals,7207,Semi-Finished Iron,2024,5785008572.0,1.536
+15,Metals,7208,Hot-Rolled Iron,2024,1344304510.0,0.357
+15,Metals,7209,Cold-Rolled Iron,2024,205423589.0,0.055
+15,Metals,7210,Coated Flat-Rolled Iron,2024,131125077.0,0.035
+15,Metals,7211,Large Flat-Rolled Iron,2024,15304366.0,0.004
+15,Metals,7212,Large Coated Flat-Rolled Iron,2024,10030620.0,0.003
+15,Metals,7213,Hot-Rolled Iron Bars,2024,302820255.0,0.080
+15,Metals,7214,Raw Iron Bars,2024,784357187.0,0.208
+15,Metals,7215,Other Iron Bars,2024,4273878.0,0.001
+15,Metals,7216,Iron Blocks,2024,378611870.0,0.101
+15,Metals,7217,Iron Wire,2024,81049336.0,0.022
+15,Metals,7218,Stainless Steel Ingots,2024,3585307.0,0.001
+15,Metals,7219,Large Flat-Rolled Stainless Steel,2024,19150344.0,0.005
+15,Metals,7220,Flat-Rolled Stainless Steel,2024,769719.0,0.000
+15,Metals,7221,Hot-Rolled Stainless Steel Bars,2024,2108.0,0.000
+15,Metals,7222,Other Stainless Steel Bars,2024,4130153.0,0.001
+15,Metals,7223,Stainless Steel Wire,2024,1480108.0,0.000
+15,Metals,7224,Steel Ingots,2024,159152078.0,0.042
+15,Metals,7225,Flat Flat-Rolled Steel,2024,355357200.0,0.094
+15,Metals,7226,Flat-Rolled Iron,2024,9406928.0,0.002
+15,Metals,7227,Steel Bars,2024,22180716.0,0.006
+15,Metals,7228,Other Steel Bars,2024,96686006.0,0.026
+15,Metals,7229,Steel Wire,2024,5588111.0,0.001
+15,Metals,7301,Iron Sheet Piling,2024,7547627.0,0.002
+15,Metals,7302,Iron Railway Products,2024,68894673.0,0.018
+15,Metals,7303,Cast Iron Pipes,2024,1116804.0,0.000
+15,Metals,7304,Iron Pipes,2024,672462951.0,0.179
+15,Metals,7305,Other Large Iron Pipes,2024,437882643.0,0.116
+15,Metals,7306,Other Small Iron Pipes,2024,392076609.0,0.104
+15,Metals,7307,Iron Pipe Fittings,2024,87230084.0,0.023
+15,Metals,7308,Iron Structures,2024,750045153.0,0.199
+15,Metals,7309,Large Iron Containers,2024,49858940.0,0.013
+15,Metals,7310,Small Iron Containers,2024,18582889.0,0.005
+15,Metals,7311,Iron Gas Containers,2024,10123639.0,0.003
+15,Metals,7312,Stranded Iron Wire,2024,29802773.0,0.008
+15,Metals,7313,Barbed Wire,2024,536745.0,0.000
+15,Metals,7314,Iron Cloth,2024,12141520.0,0.003
+15,Metals,7315,Iron Chains,2024,7480075.0,0.002
+15,Metals,7316,Iron Anchors,2024,32112.0,0.000
+15,Metals,7317,Iron Nails,2024,6963064.0,0.002
+15,Metals,7318,Iron Fasteners,2024,48673689.0,0.013
+15,Metals,7319,Iron Sewing Needles,2024,200444.0,0.000
+15,Metals,7320,Iron Springs,2024,13740513.0,0.004
+15,Metals,7321,Iron Stovetops,2024,9125858.0,0.002
+15,Metals,7322,Iron Radiators,2024,24046996.0,0.006
+15,Metals,7323,Iron Housewares,2024,32919601.0,0.009
+15,Metals,7324,Iron Toiletry,2024,5170098.0,0.001
+15,Metals,7325,Other Cast Iron Products,2024,20572062.0,0.005
+15,Metals,7326,Other Iron Products,2024,277681479.0,0.074
+15,Metals,7401,Precipitated Copper,2024,8529585.0,0.002
+15,Metals,7402,Raw Copper,2024,384605530.0,0.102
+15,Metals,7403,Refined Copper,2024,3218266635.0,0.854
+15,Metals,7404,Scrap Copper,2024,728473098.0,0.193
+15,Metals,7405,Copper Alloys,2024,792535.0,0.000
+15,Metals,7406,Copper Powder,2024,43428733.0,0.012
+15,Metals,7407,Copper Bars,2024,5802130.0,0.002
+15,Metals,7408,Copper Wire,2024,792757108.0,0.210
+15,Metals,7409,Copper Plating,2024,8477572.0,0.002
+15,Metals,7410,Copper Foil,2024,1117744.0,0.000
+15,Metals,7411,Copper Pipes,2024,6414301.0,0.002
+15,Metals,7412,Copper Pipe Fittings,2024,7516878.0,0.002
+15,Metals,7413,Stranded Copper Wire,2024,589537.0,0.000
+15,Metals,7415,Copper Fasteners,2024,1393084.0,0.000
+15,Metals,7418,Copper Housewares,2024,280744.0,0.000
+15,Metals,7419,Other Copper Products,2024,2994633.0,0.001
+15,Metals,7501,Nickel Mattes,2024,846637695.0,0.225
+15,Metals,7502,Raw Nickel,2024,1192626592.0,0.317
+15,Metals,7503,Scrap Nickel,2024,4975199.0,0.001
+15,Metals,7504,Nickel Powder,2024,39719246.0,0.011
+15,Metals,7505,Nickel Bars,2024,3104924.0,0.001
+15,Metals,7506,Nickel Sheets,2024,19838423.0,0.005
+15,Metals,7507,Nickel Pipes,2024,286246.0,0.000
+15,Metals,7508,Other Nickel Products,2024,1410693.0,0.000
+15,Metals,7601,Raw Aluminium,2024,7255892704.0,1.926
+15,Metals,7602,Scrap Aluminium,2024,20060702.0,0.005
+15,Metals,7603,Aluminium Powder,2024,21222179.0,0.006
+15,Metals,7604,Aluminium Bars,2024,46829424.0,0.012
+15,Metals,7605,Aluminium Wire,2024,279092050.0,0.074
+15,Metals,7606,Aluminium Plating,2024,59983463.0,0.016
+15,Metals,7607,Aluminium Foil,2024,13682662.0,0.004
+15,Metals,7608,Aluminium Pipes,2024,2958446.0,0.001
+15,Metals,7609,Aluminium Pipe Fittings,2024,1092114.0,0.000
+15,Metals,7610,Aluminium Structures,2024,28428210.0,0.008
+15,Metals,7611,Large Aluminium Containers,2024,682.0,0.000
+15,Metals,7612,Aluminium Cans,2024,93389894.0,0.025
+15,Metals,7613,Aluminium Gas Containers,2024,363732.0,0.000
+15,Metals,7614,Stranded Aluminium Wire,2024,9337613.0,0.002
+15,Metals,7615,Aluminium Housewares,2024,31896856.0,0.008
+15,Metals,7616,Other Aluminium Products,2024,41736783.0,0.011
+15,Metals,7801,Raw Lead,2024,25693790.0,0.007
+15,Metals,7802,Scrap Lead,2024,5234.0,0.000
+15,Metals,7804,Lead Sheets,2024,315308.0,0.000
+15,Metals,7806,Other Lead Products,2024,760640.0,0.000
+15,Metals,7901,Raw Zinc,2024,1144167.0,0.000
+15,Metals,7902,Scrap Waste,2024,15285.0,0.000
+15,Metals,7903,Zinc Powder,2024,117212.0,0.000
+15,Metals,7904,Zinc Bars,2024,374442.0,0.000
+15,Metals,7905,Zinc Sheets,2024,74100.0,0.000
+15,Metals,7907,Other Zinc Products,2024,1624288.0,0.000
+15,Metals,8001,Raw Tin,2024,9091320.0,0.002
+15,Metals,8003,Tin Bars,2024,297997.0,0.000
+15,Metals,8007,Other Tin Products,2024,40785.0,0.000
+15,Metals,8101,Tungsten,2024,1189985.0,0.000
+15,Metals,8102,Molybdenum,2024,85746.0,0.000
+15,Metals,8104,Magnesium,2024,4354360.0,0.001
+15,Metals,8105,Cobalt,2024,30485490.0,0.008
+15,Metals,8106,Bismuth,2024,212701.0,0.000
+15,Metals,8107,Cadmium,2024,838051.0,0.000
+15,Metals,8108,Titanium,2024,761143915.0,0.202
+15,Metals,8109,Zirconium,2024,1344489.0,0.000
+15,Metals,8110,Antimony,2024,157754.0,0.000
+15,Metals,8111,Manganese,2024,233669.0,0.000
+15,Metals,8112,Other Metals,2024,85346380.0,0.023
+15,Metals,8113,Cermets,2024,244975.0,0.000
+15,Metals,8201,Garden Tools,2024,3828127.0,0.001
+15,Metals,8202,Hand Saws,2024,2649391.0,0.001
+15,Metals,8203,Hand Tools,2024,2479804.0,0.001
+15,Metals,8204,Wrenches,2024,2938746.0,0.001
+15,Metals,8205,Other Hand Tools,2024,14210265.0,0.004
+15,Metals,8206,Tool Sets,2024,2454556.0,0.001
+15,Metals,8207,Interchangeable Tool Parts,2024,33592282.0,0.009
+15,Metals,8208,Cutting Blades,2024,3696190.0,0.001
+15,Metals,8209,Tool Plates,2024,1669385.0,0.000
+15,Metals,8210,Cooking Hand Tools,2024,513264.0,0.000
+15,Metals,8211,Knives,2024,1900710.0,0.001
+15,Metals,8212,Razor Blades,2024,30978299.0,0.008
+15,Metals,8213,Scissors,2024,458913.0,0.000
+15,Metals,8214,Other Cutlery,2024,1892172.0,0.001
+15,Metals,8215,Cutlery Sets,2024,1384093.0,0.000
+15,Metals,8301,Padlocks,2024,8712535.0,0.002
+15,Metals,8302,Metal Mountings,2024,37293191.0,0.010
+15,Metals,8303,Safes,2024,4754421.0,0.001
+15,Metals,8304,Filing Cabinets,2024,252868.0,0.000
+15,Metals,8305,Metal Office Supplies,2024,922041.0,0.000
+15,Metals,8306,Bells and Other Metal Ornaments,2024,2097545.0,0.001
+15,Metals,8307,Flexible Metal Tubing,2024,6741692.0,0.002
+15,Metals,8308,Other Metal Fasteners,2024,1302755.0,0.000
+15,Metals,8309,Metal Stoppers,2024,28562560.0,0.008
+15,Metals,8310,Metal Signs,2024,622853.0,0.000
+15,Metals,8311,Coated Metal Soldering Products,2024,22389168.0,0.006
+16,Machines,8401,Nuclear Reactors,2024,1349912438.0,0.358
+16,Machines,8402,Steam Boilers,2024,81556734.0,0.022
+16,Machines,8403,Central Heating Boilers,2024,35432502.0,0.009
+16,Machines,8404,Boiler Plants,2024,3932991.0,0.001
+16,Machines,8405,Water and Gas Generators,2024,2009972.0,0.001
+16,Machines,8406,Steam Turbines,2024,80669121.0,0.021
+16,Machines,8407,Spark-Ignition Engines,2024,32209569.0,0.009
+16,Machines,8408,Combustion Engines,2024,25071055.0,0.007
+16,Machines,8409,Engine Parts,2024,33313515.0,0.009
+16,Machines,8410,Hydraulic Turbines,2024,12040235.0,0.003
+16,Machines,8411,Gas Turbines,2024,256498856.0,0.068
+16,Machines,8412,Other Engines,2024,15857593.0,0.004
+16,Machines,8413,Liquid Pumps,2024,186633469.0,0.050
+16,Machines,8414,Air Pumps,2024,82223383.0,0.022
+16,Machines,8415,Air Conditioners,2024,26250855.0,0.007
+16,Machines,8416,Liquid Fuel Furnaces,2024,3095586.0,0.001
+16,Machines,8417,Industrial Furnaces,2024,7867555.0,0.002
+16,Machines,8418,Refrigerators,2024,191485092.0,0.051
+16,Machines,8419,Other Heating Machinery,2024,306133956.0,0.081
+16,Machines,8420,Rolling Machines,2024,1472828.0,0.000
+16,Machines,8421,Centrifuges,2024,165895393.0,0.044
+16,Machines,8422,Washing and Bottling Machines,2024,18973789.0,0.005
+16,Machines,8423,Scales,2024,5487033.0,0.001
+16,Machines,8424,Liquid Dispersing Machines,2024,40605025.0,0.011
+16,Machines,8425,Pulley Systems,2024,13567219.0,0.004
+16,Machines,8426,Cranes,2024,45596898.0,0.012
+16,Machines,8427,Fork-Lifts,2024,4628929.0,0.001
+16,Machines,8428,Lifting Machinery,2024,29996617.0,0.008
+16,Machines,8429,Large Construction Vehicles,2024,32100545.0,0.009
+16,Machines,8430,Other Construction Vehicles,2024,23434828.0,0.006
+16,Machines,8431,Excavation Machinery,2024,73678989.0,0.020
+16,Machines,8432,Soil Preparation Machinery,2024,45207390.0,0.012
+16,Machines,8433,Harvesting Machinery,2024,91179161.0,0.024
+16,Machines,8434,Dairy Machinery,2024,8789536.0,0.002
+16,Machines,8435,Fruit Pressing Machinery,2024,36000.0,0.000
+16,Machines,8436,Other Agricultural Machinery,2024,14529909.0,0.004
+16,Machines,8437,Mill Machinery,2024,5041104.0,0.001
+16,Machines,8438,Industrial Food Preperation Machinery,2024,22508918.0,0.006
+16,Machines,8439,Papermaking Machines,2024,381555.0,0.000
+16,Machines,8440,Book-binding Machines,2024,68789.0,0.000
+16,Machines,8441,Other Paper Machinery,2024,1962585.0,0.001
+16,Machines,8442,Print Production Machinery,2024,1458382.0,0.000
+16,Machines,8443,Industrial Printers,2024,6834992.0,0.002
+16,Machines,8445,Textile Fiber Machinery,2024,76014.0,0.000
+16,Machines,8446,Looms,2024,142538.0,0.000
+16,Machines,8447,Knitting Machines,2024,140306.0,0.000
+16,Machines,8448,Knitting Machine Accessories,2024,476613.0,0.000
+16,Machines,8449,Felt Machinery,2024,258203.0,0.000
+16,Machines,8450,Household Washing Machines,2024,34000153.0,0.009
+16,Machines,8451,Textile Processing Machines,2024,2898869.0,0.001
+16,Machines,8452,Sewing Machines,2024,1641830.0,0.000
+16,Machines,8453,Leather Machinery,2024,21350.0,0.000
+16,Machines,8454,Casting Machines,2024,7097596.0,0.002
+16,Machines,8455,Metal-Rolling Mills,2024,28116135.0,0.007
+16,Machines,8456,Non-Mechanical Removal Machinery,2024,2368253.0,0.001
+16,Machines,8457,Metalworking Transfer Machines,2024,319592.0,0.000
+16,Machines,8458,Metal Lathes,2024,2618242.0,0.001
+16,Machines,8459,Drilling Machines,2024,3440712.0,0.001
+16,Machines,8460,Metal Finishing Machines,2024,2084005.0,0.001
+16,Machines,8461,Metalworking Machines,2024,904328.0,0.000
+16,Machines,8462,Forging Machines,2024,12174936.0,0.003
+16,Machines,8463,Other Non-Metal Removal Machinery,2024,710947.0,0.000
+16,Machines,8464,Stone Working Machines,2024,285975.0,0.000
+16,Machines,8465,Woodworking machines,2024,3854752.0,0.001
+16,Machines,8466,Metalworking Machine Parts,2024,2042603.0,0.001
+16,Machines,8467,Motor-working Tools,2024,13351907.0,0.004
+16,Machines,8468,Soldering and Welding Machinery,2024,1049758.0,0.000
+16,Machines,8470,Calculators,2024,4496410.0,0.001
+16,Machines,8471,Computers,2024,28448356.0,0.008
+16,Machines,8472,Other Office Machines,2024,7696685.0,0.002
+16,Machines,8473,Office Machine Parts,2024,18656589.0,0.005
+16,Machines,8474,Stone Processing Machines,2024,135749871.0,0.036
+16,Machines,8475,Glass Working Machines,2024,337649.0,0.000
+16,Machines,8476,Vending Machines,2024,6875587.0,0.002
+16,Machines,8477,Rubberworking Machinery,2024,5512690.0,0.001
+16,Machines,8478,Tobacco Processing Machines,2024,28822.0,0.000
+16,Machines,8479,Machinery Having Individual Functions,2024,80107553.0,0.021
+16,Machines,8480,Metal Molds,2024,6107423.0,0.002
+16,Machines,8481,Valves,2024,268822184.0,0.071
+16,Machines,8482,Ball Bearings,2024,26886182.0,0.007
+16,Machines,8483,Transmissions,2024,68888575.0,0.018
+16,Machines,8484,Gaskets,2024,12701309.0,0.003
+16,Machines,8486,"Machines and apparatus of a kind used solely or principally for the manufacture of semiconductor boules or wafers, semiconductor devices, electronic integrated circuits or flat panel displays",2024,3858881.0,0.001
+16,Machines,8487,"Machinery parts, not containing electrical connectors, insulators, coils, contacts or other electrical features, not specified or included elsewhere in this Chapter.",2024,4468694.0,0.001
+16,Machines,8501,Electric Motors,2024,63874662.0,0.017
+16,Machines,8502,Electric Generating Sets,2024,14750842.0,0.004
+16,Machines,8503,Electric Motor Parts,2024,17956270.0,0.005
+16,Machines,8504,Electrical Transformers,2024,96084077.0,0.026
+16,Machines,8505,Electromagnets,2024,3415790.0,0.001
+16,Machines,8506,Batteries,2024,1833032.0,0.000
+16,Machines,8507,Electric Batteries,2024,28142273.0,0.007
+16,Machines,8508,Vacuum Cleaners,2024,14547337.0,0.004
+16,Machines,8509,Other Domestic Electric Housewares,2024,15560596.0,0.004
+16,Machines,8510,Hair Trimmers,2024,2136597.0,0.001
+16,Machines,8511,Electrical Ignitions,2024,21116116.0,0.006
+16,Machines,8512,Electrical Lighting and Signalling Equipment,2024,31927348.0,0.008
+16,Machines,8513,Portable Lighting,2024,2504946.0,0.001
+16,Machines,8514,Electric Furnaces,2024,13353004.0,0.004
+16,Machines,8515,Electric Soldering Equipment,2024,12656441.0,0.003
+16,Machines,8516,Electric Heaters,2024,108955838.0,0.029
+16,Machines,8517,Telephones,2024,139820638.0,0.037
+16,Machines,8518,Microphones and Headphones,2024,13535570.0,0.004
+16,Machines,8519,Sound Recording Equipment,2024,1323236.0,0.000
+16,Machines,8521,Video Recording Equipment,2024,2907479.0,0.001
+16,Machines,8522,Audio and Video Recording Accessories,2024,356476.0,0.000
+16,Machines,8523,Blank Audio Media,2024,113781230.0,0.030
+16,Machines,8525,Broadcasting Equipment,2024,9076807.0,0.002
+16,Machines,8526,Navigation Equipment,2024,66259241.0,0.018
+16,Machines,8527,Radio Receivers,2024,1452241.0,0.000
+16,Machines,8528,Video Displays,2024,24816444.0,0.007
+16,Machines,8529,Broadcasting Accessories,2024,19209764.0,0.005
+16,Machines,8530,Traffic Signals,2024,36241046.0,0.010
+16,Machines,8531,Audio Alarms,2024,42853343.0,0.011
+16,Machines,8532,Electrical Capacitors,2024,934437.0,0.000
+16,Machines,8533,Electrical Resistors,2024,3093543.0,0.001
+16,Machines,8534,Printed Circuit Boards,2024,909884.0,0.000
+16,Machines,8535,High-voltage Protection Equipment,2024,52136605.0,0.014
+16,Machines,8536,Low-voltage Protection Equipment,2024,74911935.0,0.020
+16,Machines,8537,Electrical Control Boards,2024,238975626.0,0.063
+16,Machines,8538,Electrical Power Accessories,2024,43128528.0,0.011
+16,Machines,8539,Electric Filament,2024,17384484.0,0.005
+16,Machines,8540,Cathode Tubes,2024,6860767.0,0.002
+16,Machines,8541,Semiconductor Devices,2024,20330458.0,0.005
+16,Machines,8542,Integrated Circuits,2024,14225843.0,0.004
+16,Machines,8543,Other Electrical Machinery,2024,48319945.0,0.013
+16,Machines,8544,Insulated Wire,2024,295509022.0,0.078
+16,Machines,8545,Carbon-based Electronics,2024,31212267.0,0.008
+16,Machines,8546,Electrical Insulators,2024,51567233.0,0.014
+16,Machines,8547,Metal Insulating Fittings,2024,5191903.0,0.001
+16,Machines,8548,Electrical Parts,2024,752865.0,0.000
+17,Transportation,8601,Electric Locomotives,2024,101492.0,0.000
+17,Transportation,8602,Other Locomotives (N.E.S.),2024,7496376.0,0.002
+17,Transportation,8603,Self-Propelled Rail Transport,2024,92848186.0,0.025
+17,Transportation,8604,Railway Maintenance Vehicles,2024,30265465.0,0.008
+17,Transportation,8605,Railway Passenger Cars,2024,142052899.0,0.038
+17,Transportation,8606,Railway Freight Cars,2024,311406342.0,0.083
+17,Transportation,8607,Locomotive Parts,2024,160158655.0,0.043
+17,Transportation,8608,Railway Track Fixtures,2024,67396593.0,0.018
+17,Transportation,8609,Railway Cargo Containers,2024,15228759.0,0.004
+17,Transportation,8701,Tractors,2024,32795151.0,0.009
+17,Transportation,8702,Buses,2024,8237595.0,0.002
+17,Transportation,8703,Cars,2024,95351878.0,0.025
+17,Transportation,8704,Delivery Trucks,2024,30082365.0,0.008
+17,Transportation,8705,Special purpose motor vehicles,2024,48005847.0,0.013
+17,Transportation,8706,Motor vehicle (8701 to 8705) chassis fitted with engine,2024,25799916.0,0.007
+17,Transportation,8707,Vehicle Bodies (including cabs) for the motor vehicles (8701 to 8705),2024,67430648.0,0.018
+17,Transportation,8708,Motor vehicles; parts and accessories (8701 to 8705),2024,305866589.0,0.081
+17,Transportation,8709,Work Trucks,2024,2192607.0,0.001
+17,Transportation,8710,Tanks and Armored vehicles,2024,33945975.0,0.009
+17,Transportation,8711,Motorcycles and cycles,2024,4356971.0,0.001
+17,Transportation,8712,"Bicycles, delivery tricycles, other cycles",2024,2612306.0,0.001
+17,Transportation,8713,Wheelchairs,2024,2617040.0,0.001
+17,Transportation,8714,Bi-Wheel Vehicle Parts,2024,3885063.0,0.001
+17,Transportation,8715,Baby Carriages,2024,2952166.0,0.001
+17,Transportation,8716,"Trailers and semi-trailers, not mechanically propelled vehicles",2024,39091758.0,0.010
+17,Transportation,8801,Non-powered Aircraft,2024,579.0,0.000
+17,Transportation,8802,"Planes, Helicopters, and/or Spacecraft",2024,306609033.0,0.081
+17,Transportation,8803,"Aircraft parts (gliders, balloons, and powered aircraft)",2024,269468073.0,0.072
+17,Transportation,8804,Parachutes,2024,120382.0,0.000
+17,Transportation,8805,Aircraft Launch Gear,2024,1624076.0,0.000
+17,Transportation,8901,Passenger and Cargo Ships,2024,8315522.0,0.002
+17,Transportation,8902,Fishing Ships,2024,3683955.0,0.001
+17,Transportation,8903,Recreational Boats,2024,2721879.0,0.001
+17,Transportation,8904,Tug Boats,2024,1114174.0,0.000
+17,Transportation,8905,Special Purpose Ships,2024,922531.0,0.000
+17,Transportation,8906,Other Sea Vessels,2024,469095.0,0.000
+17,Transportation,8907,Other Floating Structures,2024,514720.0,0.000
+17,Transportation,8908,Scrap Vessels,2024,9405512.0,0.002
+18,Instruments,9001,Optical Fibers and optical fibre bundles,2024,24023644.0,0.006
+18,Instruments,9002,Mirrors and Lenses,2024,2607825.0,0.001
+18,Instruments,9003,Eyewear Frames,2024,399627.0,0.000
+18,Instruments,9004,Eyewear,2024,4170993.0,0.001
+18,Instruments,9005,Binoculars and Telescopes,2024,652606.0,0.000
+18,Instruments,9006,Cameras,2024,378726.0,0.000
+18,Instruments,9007,Video Cameras,2024,12119.0,0.000
+18,Instruments,9008,Image Projectors,2024,91470.0,0.000
+18,Instruments,9010,Photo Lab Equipment,2024,113399.0,0.000
+18,Instruments,9011,Microscopes,2024,993266.0,0.000
+18,Instruments,9012,Non-optical Microscopes,2024,412454.0,0.000
+18,Instruments,9013,LCDs,2024,26245914.0,0.007
+18,Instruments,9014,Compasses,2024,1905757.0,0.001
+18,Instruments,9015,Surveying Equipment,2024,35937935.0,0.010
+18,Instruments,9016,Balances,2024,285459.0,0.000
+18,Instruments,9017,Drafting Tools,2024,3300395.0,0.001
+18,Instruments,9018,Medical Instruments,2024,54142039.0,0.014
+18,Instruments,9019,Therapeutic Appliances,2024,12855987.0,0.003
+18,Instruments,9020,Breathing Appliances,2024,6396395.0,0.002
+18,Instruments,9021,Orthopedic Appliances,2024,20339762.0,0.005
+18,Instruments,9022,X-Ray Equipment,2024,10336328.0,0.003
+18,Instruments,9023,Instructional Models,2024,26202818.0,0.007
+18,Instruments,9024,Tensile Testing Machines,2024,2610312.0,0.001
+18,Instruments,9025,Hydrometers,2024,16403838.0,0.004
+18,Instruments,9026,Gas and Liquid Flow Measuring Instruments,2024,47021441.0,0.012
+18,Instruments,9027,Chemical Analysis Instruments,2024,31410257.0,0.008
+18,Instruments,9028,Utility Meters,2024,33202103.0,0.009
+18,Instruments,9029,Revolution Counters,2024,2347564.0,0.001
+18,Instruments,9030,Oscilloscopes,2024,50325984.0,0.013
+18,Instruments,9031,Other Measuring Instruments,2024,92528215.0,0.025
+18,Instruments,9032,Thermostats,2024,44464648.0,0.012
+18,Instruments,9033,Opto-Electric Instrument Parts,2024,3374584.0,0.001
+18,Instruments,9101,Precious Metal Watches,2024,5931967.0,0.002
+18,Instruments,9102,Base Metal Watches,2024,2480143.0,0.001
+18,Instruments,9103,Clocks with Watch Movements,2024,35453.0,0.000
+18,Instruments,9104,Dashboard Clocks,2024,66461.0,0.000
+18,Instruments,9105,Other Clocks,2024,2357212.0,0.001
+18,Instruments,9106,Time Recording Instruments,2024,69273.0,0.000
+18,Instruments,9107,Time Switches,2024,115657.0,0.000
+18,Instruments,9108,Watch Movements,2024,196833.0,0.000
+18,Instruments,9109,Clock Movements,2024,110355.0,0.000
+18,Instruments,9110,Incomplete Movement Sets,2024,1384.0,0.000
+18,Instruments,9111,Watch Cases and Parts,2024,15198.0,0.000
+18,Instruments,9112,Clock Cases and Parts,2024,160.0,0.000
+18,Instruments,9113,Watch Straps,2024,242970.0,0.000
+18,Instruments,9114,Other Clocks and Watches,2024,21847.0,0.000
+18,Instruments,9201,Pianos,2024,14862.0,0.000
+18,Instruments,9202,String Instruments,2024,481681.0,0.000
+18,Instruments,9205,Wind Instruments,2024,406879.0,0.000
+18,Instruments,9206,Percussion,2024,638174.0,0.000
+18,Instruments,9207,Electric Musical Instruments,2024,692980.0,0.000
+18,Instruments,9208,Other Musical Instruments,2024,136365.0,0.000
+18,Instruments,9209,Musical Instrument Parts,2024,308219.0,0.000
+19,Weapons,9301,Military Weapons,2024,18601.0,0.000
+19,Weapons,9302,Handguns,2024,78593.0,0.000
+19,Weapons,9303,Other Firearms,2024,1693599.0,0.000
+19,Weapons,9304,"Spring, Air, and Gas Guns",2024,29670.0,0.000
+19,Weapons,9305,Weapons Parts and Accessories,2024,5924956.0,0.002
+19,Weapons,9306,Explosive Ammunition,2024,10828176.0,0.003
+19,Weapons,9307,Bladed Weapons and Accessories,2024,42351.0,0.000
+20,Miscellaneous,9401,Seats,2024,54120833.0,0.014
+20,Miscellaneous,9402,Medical Furniture,2024,2661101.0,0.001
+20,Miscellaneous,9403,Other Furniture,2024,154146176.0,0.041
+20,Miscellaneous,9404,Mattresses,2024,18064858.0,0.005
+20,Miscellaneous,9405,Light Fixtures,2024,44056180.0,0.012
+20,Miscellaneous,9406,Prefabricated Buildings,2024,42503335.0,0.011
+20,Miscellaneous,9503,Other toys,2024,45421385.0,0.012
+20,Miscellaneous,9504,Video and Card Games,2024,12029172.0,0.003
+20,Miscellaneous,9505,Party Decorations,2024,5805531.0,0.002
+20,Miscellaneous,9506,Sports Equipment,2024,73834814.0,0.020
+20,Miscellaneous,9507,Fishing and Hunting Equipment,2024,2328880.0,0.001
+20,Miscellaneous,9508,Fairground Amusements,2024,3174488.0,0.001
+20,Miscellaneous,9601,Worked Ivory and Bone,2024,276266.0,0.000
+20,Miscellaneous,9602,Vegetable and Mineral Carvings,2024,1306265.0,0.000
+20,Miscellaneous,9603,Brooms,2024,22320233.0,0.006
+20,Miscellaneous,9604,Hand Sifters,2024,377900.0,0.000
+20,Miscellaneous,9605,Travel Kits,2024,80087.0,0.000
+20,Miscellaneous,9606,Buttons,2024,2772341.0,0.001
+20,Miscellaneous,9607,Zippers,2024,646774.0,0.000
+20,Miscellaneous,9608,Pens,2024,5764061.0,0.002
+20,Miscellaneous,9609,Pencils and Crayons,2024,21081835.0,0.006
+20,Miscellaneous,9610,Chalkboards,2024,1291456.0,0.000
+20,Miscellaneous,9611,Rubber Stamps,2024,113559.0,0.000
+20,Miscellaneous,9612,Ink Ribbons,2024,485189.0,0.000
+20,Miscellaneous,9613,Lighters,2024,4649426.0,0.001
+20,Miscellaneous,9614,Smoking Pipes,2024,2730057.0,0.001
+20,Miscellaneous,9615,Combs,2024,2996084.0,0.001
+20,Miscellaneous,9616,Scent Sprays,2024,1540559.0,0.000
+20,Miscellaneous,9617,Vacuum Flask,2024,1288432.0,0.000
+20,Miscellaneous,9618,Mannequins,2024,391302.0,0.000
+20,Miscellaneous,9619,Sanitary towels (pads),2024,158530964.0,0.042
+20,Miscellaneous,9620,"Monopods, bipods, tripods and similar articles",2024,755004.0,0.000
+21,Arts and Antiques,9701,Paintings,2024,46417153.0,0.012
+21,Arts and Antiques,9702,Prints,2024,39424.0,0.000
+21,Arts and Antiques,9703,Sculptures,2024,628453.0,0.000
+21,Arts and Antiques,9704,Revenue Stamps,2024,24004.0,0.000
+21,Arts and Antiques,9705,Collector's Items,2024,6688299.0,0.002
+21,Arts and Antiques,9706,Antiques,2024,9025822.0,0.002

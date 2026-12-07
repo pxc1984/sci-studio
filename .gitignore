@@ -1,0 +1,22 @@
+# --- LaTeX ---
+build/
+*.aux
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+
+# --- Python / Jupyter ---
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# --- ОС ---
+.DS_Store
+Thumbs.db
+
+# --- Прочее ---
+*.tmp
+*.bak
