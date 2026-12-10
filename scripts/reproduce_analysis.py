@@ -65,14 +65,17 @@ for font_path in (ROOT / "article" / "fonts").glob("*.otf"):
     font_manager.fontManager.addfont(str(font_path))
 plt.rcParams.update({
     "font.family": "CMU Sans Serif",
-    "font.size": 10,
+    "font.size": 13,
     "figure.dpi": 150,
     "savefig.dpi": 300,
     "savefig.bbox": "tight",
     "axes.spines.top": False,
     "axes.spines.right": False,
-    "axes.titlesize": 11,
-    "axes.labelsize": 10,
+    "axes.titlesize": 14,
+    "axes.labelsize": 13,
+    "xtick.labelsize": 12,
+    "ytick.labelsize": 12,
+    "legend.fontsize": 11,
 })
 
 ACCENT = "#3332B2"   # стальной синий из презентации обзора GTAIC
@@ -251,21 +254,21 @@ print(f"Концентрация покупателей РФ в 2024: CR3 = {cr3
 # ### Рисунки 1–2: динамика мирового рынка и география поставок России
 
 # %%
-fig, ax1 = plt.subplots(figsize=(7.2, 3.6))
+fig, ax1 = plt.subplots(figsize=(6.4, 2.9))
 ax2 = ax1.twinx()
 ax2.spines["top"].set_visible(False)
 bars = ax1.bar(years_summary["Год"], years_summary["Мировая торговля, млн долл."], color=LIGHT, width=0.62, label="Мир, млн долл.")
 line = ax2.plot(years_summary["Год"], years_summary["Россия, млн долл."], color=ACCENT, marker="o", lw=2.2, label="Россия, млн долл.")
 for x, y in zip(years_summary["Год"], years_summary["Россия, млн долл."]):
-    ax2.annotate(f"{y:.2f}", (x, y), textcoords="offset points", xytext=(0, 7), ha="center", fontsize=8.5, color=ACCENT, fontweight="bold")
+    ax2.annotate(f"{y:.2f}", (x, y), textcoords="offset points", xytext=(0, 7), ha="center", fontsize=12, color=ACCENT, fontweight="bold")
 ax1.set_ylabel("Мировая торговля, млн долл.")
 ax2.set_ylabel("Экспорт России, млн долл.", color=ACCENT)
 ax1.set_ylim(0, 3200)
 ax2.set_ylim(0, 9.0)
 ax1.set_xticks(years_summary["Год"])
 ax1.set_title("Мировая торговля натуральным мёдом и экспорт России, 2018–2024")
-ax1.legend([bars, line[0]], ["Мир (левая шкала)", "Россия (правая шкала)"], loc="lower right", frameon=False, fontsize=8.5)
-fig.text(0.01, -0.03, "Источник: расчёты по OEC/BACI (trade_i_baci_a_17, HS2017 040900), текущие доллары США.", fontsize=8, color=MUTED)
+ax1.legend([bars, line[0]], ["Мир (левая шкала)", "Россия (правая шкала)"], loc="lower right", frameon=False, fontsize=12)
+fig.text(0.01, -0.03, "Источник: расчёты по OEC/BACI (trade_i_baci_a_17, HS2017 040900), текущие доллары США.", fontsize=9.5, color=MUTED)
 fig.savefig(FIGURES_DIR / "world_dynamics.png")
 plt.close(fig)
 
@@ -274,11 +277,11 @@ fig, ax = plt.subplots(figsize=(7.2, 3.5))
 colors = [ACCENT if i < 3 else LIGHT for i in range(len(top_dest))]
 ax.barh(top_dest["Импортер"][::-1], top_dest["Поставки, млн долл."][::-1], color=colors[::-1], height=0.62)
 for i, (_, row) in enumerate(top_dest[::-1].iterrows()):
-    ax.text(row["Поставки, млн долл."] + 0.03, i, f"{row['Поставки, млн долл.']:.3f} ({row['Доля в экспорте РФ, %']:.1f}%)", va="center", fontsize=8.5)
+    ax.text(row["Поставки, млн долл."] + 0.03, i, f"{row['Поставки, млн долл.']:.3f} ({row['Доля в экспорте РФ, %']:.1f}%)", va="center", fontsize=12)
 ax.set_xlim(0, 2.65)
 ax.set_xlabel("Поставки из России, млн долл.")
 ax.set_title(f"Крупнейшие покупатели российского мёда в 2024 году (CR3 = {cr3_rus:.2f}%)")
-fig.text(0.01, -0.03, "Источник: расчёты по OEC/BACI, 2024 год. Три первых покупателя выделены акцентным цветом.", fontsize=8, color=MUTED)
+fig.text(0.01, -0.03, "Источник: расчёты по OEC/BACI, 2024 год. Три первых покупателя выделены акцентным цветом.", fontsize=9.5, color=MUTED)
 fig.savefig(FIGURES_DIR / "russia_destinations_2024.png")
 plt.close(fig)
 
@@ -315,7 +318,7 @@ ax.set_xlim(0.1, 120)
 ax.set_xlabel("Индекс Балассы RCA (логарифмическая шкала)")
 ax.set_title("Выявленное сравнительное преимущество в торговле мёдом, 2024")
 ax.legend(frameon=False, fontsize=8.5, loc="lower right")
-fig.text(0.01, -0.03, "Источник: веб-выгрузка OEC из работы недели 4. Значение ниже 1 означает отсутствие выявленной специализации.", fontsize=8, color=MUTED)
+fig.text(0.01, -0.03, "Источник: веб-выгрузка OEC из работы недели 4. Значение ниже 1 означает отсутствие выявленной специализации.", fontsize=9.5, color=MUTED)
 fig.savefig(FIGURES_DIR / "rca_comparison.png")
 plt.close(fig)
 
@@ -349,7 +352,7 @@ if db_path.exists():
     ax.set_xlabel("Обеспеченность пашней, га на человека (логарифмическая шкала)")
     ax.set_ylabel("NEX = (X - M) / (X + M)")
     ax.set_title("Пашня на человека и торговая позиция по мёду в 2024 году")
-    fig.text(0.01, -0.03, "Источник: trade_balance_honey_2024 (OEC) и World Bank WDI (AG.LND.ARBL.HA.PC). США и Новая Зеландия — иллюстрация исключений.", fontsize=8, color=MUTED)
+    fig.text(0.01, -0.03, "Источник: trade_balance_honey_2024 (OEC) и World Bank WDI (AG.LND.ARBL.HA.PC). США и Новая Зеландия — иллюстрация исключений.", fontsize=9.5, color=MUTED)
     fig.savefig(FIGURES_DIR / "resource_vs_nex.png")
     plt.close(fig)
 
@@ -410,7 +413,7 @@ save_table(cluster_profile, "07_cluster_profile")
 print(f"Кластеризация: k=3, силуэт={silhouette_score(X_cluster, labels_by_k[3]):.4f}, ARI(k=2 vs k=3)={ari_23:.3f}, ARI(k=3 vs k=4)={ari_34:.3f}")
 display(cluster_profile.round(2))
 
-fig, ax = plt.subplots(figsize=(7.2, 4.1))
+fig, ax = plt.subplots(figsize=(6.4, 3.1))
 palette = {1: ACCENT, 2: DANGER, 3: "#64748B"}
 for cl, group in markets.groupby("Кластер"):
     ax.scatter(group["Рост импорта, % в год"], group["Импорт 2022, млн долл."], s=55, color=palette.get(cl, MUTED), label=f"Кластер {cl} ({len(group)} стран)", alpha=0.9, edgecolor="white")
@@ -418,14 +421,14 @@ annotate_iso = {"USA", "DEU", "JPN", "NGA", "KOR", "POL", "IRL", "CHN"}
 for _, row in markets.iterrows():
     if row["ISO3 импортера"] in annotate_iso:
         ax.annotate(row["Импортер"], (row["Рост импорта, % в год"], row["Импорт 2022, млн долл."]),
-                    textcoords="offset points", xytext=(5, 4), fontsize=8)
+                    textcoords="offset points", xytext=(5, 4), fontsize=10)
 ax.set_yscale("log")
 ax.axvline(0, color=LIGHT, lw=0.8)
 ax.set_xlabel("Среднегодовой рост импорта в 2018–2022, %")
 ax.set_ylabel("Импорт в 2022 году, млн долл. (логарифмическая шкала)")
 ax.set_title("Тридцать импортных рынков по признакам обучающего периода 2018–2022")
-ax.legend(frameon=False, fontsize=8.5, loc="upper right")
-fig.text(0.01, -0.03, "Источник: OEC/BACI и World Bank WDI. Кластер 2 состоит из одной Нигерии (эффект малой базы).", fontsize=8, color=MUTED)
+ax.legend(frameon=False, fontsize=12, loc="upper right")
+fig.text(0.01, -0.03, "Источник: OEC/BACI и World Bank WDI. Кластер 2 состоит из одной Нигерии (эффект малой базы).", fontsize=9.5, color=MUTED)
 fig.savefig(FIGURES_DIR / "clusters_scatter.png")
 plt.close(fig)
 
@@ -590,7 +593,7 @@ ax.set_xlabel("Прогноз модели, млн долл. (сумма за 20
 ax.set_ylabel("Фактические поставки, млн долл.")
 ax.set_title("Гравитационная модель: крупнейшие потоки на тестовых годах 2023–2024")
 ax.legend(frameon=False, fontsize=8.5, loc="upper left")
-fig.text(0.01, -0.03, "Источник: расчёты по OEC/BACI. Модель систематически недооценивает сверхкрупные устойчивые связи.", fontsize=8, color=MUTED)
+fig.text(0.01, -0.03, "Источник: расчёты по OEC/BACI. Модель систематически недооценивает сверхкрупные устойчивые связи.", fontsize=9.5, color=MUTED)
 fig.savefig(FIGURES_DIR / "gravity_actual_vs_predicted.png")
 plt.close(fig)
 
@@ -732,15 +735,15 @@ top10_gaps = gap_2024.nlargest(10, "Разрыв, долл.")[
 save_table(top10_gaps, "16_top10_fe_gaps")
 display(top10_gaps.round(0))
 
-fig, ax = plt.subplots(figsize=(7.2, 3.9))
+fig, ax = plt.subplots(figsize=(6.4, 2.9))
 top10_plot = top10_gaps.head(10).iloc[::-1]
 ax.barh(top10_plot["Импортер"], top10_plot["Разрыв, долл."] / 1e3, color=[ACCENT if i < 3 else LIGHT for i in range(10)][::-1], height=0.62)
 for i, (_, row) in enumerate(top10_plot.iterrows()):
-    ax.text(row["Разрыв, долл."] / 1e3 + 3, i, f"${row['Разрыв, долл.']:,.0f}".replace(",", " "), va="center", fontsize=8.5)
+    ax.text(row["Разрыв, долл."] / 1e3 + 3, i, f"${row['Разрыв, долл.']:,.0f}".replace(",", " "), va="center", fontsize=12)
 ax.set_xlabel("Положительный разрыв (оценка FE минус факт), тыс. долл.")
 ax.set_xlim(0, 265)
 ax.set_title("Топ-10 рынков с наибольшим недоосвоенным потенциалом по модели FE, 2024")
-fig.text(0.01, -0.03, "Источник: расчёты по OEC/BACI и WDI. Разрыв отражает отклонение от модели и не является прогнозом прибыли.", fontsize=8, color=MUTED)
+fig.text(0.01, -0.03, "Источник: расчёты по OEC/BACI и WDI. Разрыв отражает отклонение от модели и не является прогнозом прибыли.", fontsize=9.5, color=MUTED)
 fig.savefig(FIGURES_DIR / "panel_top10_gaps.png")
 plt.close(fig)
 
@@ -803,7 +806,7 @@ save_table(access_results, "18_access_cost_comparison")
 display(access_results.round(3))
 
 # Рисунок 7: состав удельных расходов на 1 кг в малой и крупной партии
-fig, ax = plt.subplots(figsize=(7.2, 3.8))
+fig, ax = plt.subplots(figsize=(6.4, 2.9))
 plot_sub = access_results.loc[access_results["Сценарий"].isin([
     "Малая партия: 1 т, 1 партия/год", "Крупная партия: 20 т, 4 партии/год"
 ])].copy()
@@ -820,14 +823,14 @@ for col, label, color in [
     ax.bar(x_pos, vals, bottom=bottom, label=label, color=color, width=0.55)
     bottom += vals
 for x, total, ave in zip(x_pos, bottom, plot_sub["AVE, % стоимости"]):
-    ax.text(x, total + 0.35, f"${total:.2f}/кг\n(AVE {ave:.1f}%)", ha="center", fontsize=8.5, fontweight="bold")
+    ax.text(x, total + 0.35, f"${total:.2f}/кг\n(AVE {ave:.1f}%)", ha="center", fontsize=12, fontweight="bold")
 ax.set_xticks(x_pos)
 ax.set_xticklabels(x_labels)
 ax.set_ylabel("Удельные расходы доступа, долл. на кг мёда")
 ax.set_ylim(0, max(bottom) * 1.16)
 ax.set_title("Полная стоимость доступа на рынок (C_access) при разном объёме поставки")
-ax.legend(frameon=False, fontsize=8, ncol=2, loc="upper center", bbox_to_anchor=(0.5, -0.17))
-fig.text(0.01, -0.23, "Источник: ставки Узбекистана (ЗСТ СНГ) и ЕС (17,3% + 50 п. п.) проверены на 24.11.2026; F, B, v заданы условно при цене $3/кг.", fontsize=8, color=MUTED)
+ax.legend(frameon=False, fontsize=12, ncol=2, loc="upper center", bbox_to_anchor=(0.5, -0.17))
+fig.text(0.01, -0.23, "Источник: ставки Узбекистана (ЗСТ СНГ) и ЕС (17,3% + 50 п. п.) проверены на 24.11.2026; F, B, v заданы условно при цене $3/кг.", fontsize=9.5, color=MUTED)
 fig.savefig(FIGURES_DIR / "access_cost_comparison.png")
 plt.close(fig)
 
