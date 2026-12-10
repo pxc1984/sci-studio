@@ -315,9 +315,44 @@ ax.set_xlim(0.1, 120)
 ax.set_xlabel("Индекс Балассы RCA (логарифмическая шкала)")
 ax.set_title("Выявленное сравнительное преимущество в торговле мёдом, 2024")
 ax.legend(frameon=False, fontsize=8.5, loc="lower right")
-fig.text(0.01, -0.03, "Источник: OEC/BACI и расчёты команды за неделю 4. Значение ниже 1 означает отсутствие выявленной специализации.", fontsize=8, color=MUTED)
+fig.text(0.01, -0.03, "Источник: веб-выгрузка OEC из работы недели 4. Значение ниже 1 означает отсутствие выявленной специализации.", fontsize=8, color=MUTED)
 fig.savefig(FIGURES_DIR / "rca_comparison.png")
 plt.close(fig)
+
+# Проверка ресурсной гипотезы: пашня на человека против нормированного чистого экспорта (NEX)
+import sqlite3
+db_path = ROOT / "db" / "case_honey.db"
+if db_path.exists():
+    with sqlite3.connect(db_path) as con:
+        trade_balance = pd.read_sql("SELECT * FROM trade_balance_honey_2024 WHERE exports_usd + imports_usd > 100000", con)
+    arable_wdi, _ = load_wdi_panel("AG.LND.ARBL.HA.PC", "Пашня на человека, га", 2022, 2024)
+    arable_latest = arable_wdi.sort_values("Year").groupby("ISO3", as_index=False).last()
+    tb = trade_balance.merge(arable_latest[["ISO3", "Пашня на человека, га"]], left_on="country_id", right_on="ISO3", how="inner")
+    tb["NEX"] = (tb["exports_usd"] - tb["imports_usd"]) / (tb["exports_usd"] + tb["imports_usd"])
+    tb["Чистый экспортёр"] = tb["NEX"] > 0
+    save_table(tb, "04b_resource_vs_nex")
+    median_arable = tb["Пашня на человека, га"].median()
+    high_share = tb.loc[tb["Пашня на человека, га"] > median_arable, "Чистый экспортёр"].mean()
+    low_share = tb.loc[tb["Пашня на человека, га"] <= median_arable, "Чистый экспортёр"].mean()
+    print(f"Проверка ресурсов (N={len(tb)} стран с оборотом >$100 тыс.): медиана пашни {median_arable:.3f} га/чел.; "
+          f"доля чистых экспортёров выше медианы {100*high_share:.0f}%, ниже медианы {100*low_share:.0f}%")
+
+    fig, ax = plt.subplots(figsize=(7.2, 3.8))
+    ax.scatter(tb["Пашня на человека, га"], tb["NEX"], s=45, color=ACCENT, alpha=0.8)
+    for _, row in tb.iterrows():
+        if row["country_id"] in {"RUS", "NZL", "USA", "CHN", "JPN", "DEU", "UKR", "ARG", "KAZ", "POL", "UZB"}:
+            ax.annotate(row["country"], (row["Пашня на человека, га"], row["NEX"]),
+                        textcoords="offset points", xytext=(4, 4), fontsize=8)
+    ax.axhline(0, color=MUTED, ls="--", lw=0.9)
+    ax.set_yscale("symlog", linthresh=0.1)
+    ax.set_xscale("log")
+    ax.set_xlabel("Обеспеченность пашней, га на человека (логарифмическая шкала)")
+    ax.set_ylabel("NEX = (X - M) / (X + M)")
+    ax.set_title("Пашня на человека и торговая позиция по мёду в 2024 году")
+    fig.text(0.01, -0.03, "Источник: trade_balance_honey_2024 (OEC) и World Bank WDI (AG.LND.ARBL.HA.PC). США и Новая Зеландия — иллюстрация исключений.", fontsize=8, color=MUTED)
+    fig.savefig(FIGURES_DIR / "resource_vs_nex.png")
+    plt.close(fig)
+
 
 # Признаки рынков для кластеризации: только обучающий период 2018–2022
 train_trade = world.loc[world["Year"] < 2023].copy()
@@ -807,6 +842,25 @@ for tariff_uz_scenario in [0.0, 0.10]:
         })
 sensitivity_table = pd.DataFrame(sensitivity_rows)
 save_table(sensitivity_table, "19_access_sensitivity")
+
+# Динамика доли российского мёда в импорте Узбекистана и Польши (2018–2024)
+share_rows = []
+for iso, name in [("UZB", "Узбекистан"), ("POL", "Польша")]:
+    sub = world.loc[world["ISO3 импортера"] == iso]
+    imp = sub.groupby("Year")["Поток, долл."].sum()
+    rus = sub.loc[sub["ISO3 экспортера"] == "RUS"].groupby("Year")["Поток, долл."].sum()
+    for year in YEARS:
+        imp_val = float(imp.get(year, 0.0))
+        rus_val = float(rus.get(year, 0.0))
+        share_rows.append({
+            "Рынок": name, "Год": year,
+            "Импорт рынка, долл.": imp_val,
+            "Поставки из РФ, долл.": rus_val,
+            "Доля РФ, %": 100 * rus_val / imp_val if imp_val > 0 else np.nan,
+        })
+market_shares = pd.DataFrame(share_rows)
+save_table(market_shares, "20_market_shares")
+
 
 # %% [markdown]
 # ## 6. Выгрузка журнала источников
