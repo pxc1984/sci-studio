@@ -129,7 +129,7 @@ def load_oec_data(drilldowns: list[str], include: list[str] | None = None) -> tu
     params = {
         "cube": TRADE_CUBE,
         "drilldowns": ",".join(drilldowns),
-        "measures": "Trade Value",
+        "measures": "Trade Value,Quantity",
         "locale": "en",
         "parents": "false",
     }
@@ -152,6 +152,7 @@ def load_oec_data(drilldowns: list[str], include: list[str] | None = None) -> tu
     if "Year" in result.columns:
         result["Year"] = result["Year"].astype(int)
     result["Trade Value"] = result["Trade Value"].astype(float)
+    result["Quantity"] = pd.to_numeric(result["Quantity"], errors="coerce")
     return result, url
 
 
@@ -205,6 +206,7 @@ world = world.rename(columns={
     "Exporter Country": "Экспортер",
     "Importer Country": "Импортер",
     "Trade Value": "Поток, долл.",
+    "Quantity": "Объём, тонн",
 })
 print(f"Загружено потоков BACI: {len(world):,}; стран-экспортёров: {world['ISO3 экспортера'].nunique()}")
 
@@ -249,6 +251,34 @@ cr5_rus = rus_2024["Доля в экспорте РФ, %"].iloc[:5].sum()
 hhi_rus = ((rus_2024["Доля в экспорте РФ, %"] / 100) ** 2).sum()
 save_table(rus_2024, "03_russia_destinations_2024")
 print(f"Концентрация покупателей РФ в 2024: CR3 = {cr3_rus:.2f}%, CR5 = {cr5_rus:.2f}%, HHI = {hhi_rus:.4f}")
+
+# %% [markdown]
+# ### Удельная экспортная стоимость ($/кг)
+#
+# Делим стоимость на массу в килограммах по потокам с положительным весом. Код HS 040900 объединяет сорта и виды упаковки. По этим данным нельзя выделить долю продаж наливом или оценить наценку за фасовку.
+
+# %%
+weighed_flows = world.loc[world["Объём, тонн"].gt(0)]
+unit_world_year = weighed_flows.groupby("Year")[["Поток, долл.", "Объём, тонн"]].sum()
+unit_world_year["Мир, $/кг"] = unit_world_year["Поток, долл."] / (unit_world_year["Объём, тонн"] * 1000)
+unit_rus_year = weighed_flows.loc[weighed_flows["ISO3 экспортера"] == "RUS"].groupby("Year")[["Поток, долл.", "Объём, тонн"]].sum()
+unit_rus_year["Россия, $/кг"] = unit_rus_year["Поток, долл."] / (unit_rus_year["Объём, тонн"] * 1000)
+unit_by_year = unit_world_year[["Мир, $/кг"]].join(unit_rus_year[["Россия, $/кг", "Объём, тонн"]].rename(columns={"Объём, тонн": "Экспорт РФ, тонн"}))
+unit_by_year.index.name = "Год"
+save_table(unit_by_year.reset_index(), "03b_unit_values_by_year")
+
+exp_uv_2024 = (
+    world.loc[(world["Year"] == 2024) & (world["Объём, тонн"] > 0)]
+    .groupby("Экспортер", as_index=False)[["Поток, долл.", "Объём, тонн"]]
+    .sum()
+)
+exp_uv_2024["Цена, $/кг"] = exp_uv_2024["Поток, долл."] / (exp_uv_2024["Объём, тонн"] * 1000)
+save_table(exp_uv_2024.sort_values("Поток, долл.", ascending=False), "03c_exporters_unit_values_2024")
+
+world_uv_2024 = unit_world_year.loc[2024, "Мир, $/кг"]
+rus_uv_2024 = unit_rus_year.loc[2024, "Россия, $/кг"]
+print(f"Средняя цена 2024: мир ${world_uv_2024:.2f}/кг, Россия ${rus_uv_2024:.2f}/кг "
+      f"(в 2018 году было ${unit_rus_year.loc[2018, 'Россия, $/кг']:.2f}/кг)")
 
 # %% [markdown]
 # ### Рисунки 1–2: динамика мирового рынка и география поставок России
@@ -319,6 +349,29 @@ ax.set_ylim(-0.6, 9.8)
 ax.set_title("Выявленное сравнительное преимущество в торговле мёдом, 2024", pad=16)
 ax.legend(frameon=False, fontsize=8.5, loc="lower right")
 fig.savefig(FIGURES_DIR / "rca_comparison.png")
+plt.close(fig)
+
+# Удельная экспортная стоимость мёда по странам, 2024 год ($/кг)
+uv_map = exp_uv_2024.set_index("Экспортер")["Цена, $/кг"]
+uv_items = [
+    ("Россия, 2018", float(unit_rus_year.loc[2018, "Россия, $/кг"]), MUTED),
+    ("Россия, 2024", rus_uv_2024, ACCENT),
+    ("Китай, 2024", float(uv_map["China"]), LIGHT),
+    ("Мир, среднее 2024", world_uv_2024, "#94A3B8"),
+    ("Украина, 2024", float(uv_map["Ukraine"]), LIGHT),
+    ("Аргентина, 2024", float(uv_map["Argentina"]), LIGHT),
+    ("Испания, 2024", float(uv_map["Spain"]), "#64748B"),
+    ("Германия, 2024", float(uv_map["Germany"]), "#64748B"),
+    ("Новая Зеландия, 2024", float(uv_map["New Zealand"]), OK),
+][::-1]
+fig, ax = plt.subplots(figsize=(6.4, 3.3))
+ax.barh([x[0] for x in uv_items], [x[1] for x in uv_items], color=[x[2] for x in uv_items], height=0.62)
+for i, (_, val, _) in enumerate(uv_items):
+    ax.text(val + 0.35, i, f"${val:.2f}", va="center", fontsize=12, fontweight="bold")
+ax.set_xlim(0, 26.5)
+ax.set_xlabel("Удельная экспортная стоимость, долл./кг")
+ax.set_ylim(-0.6, len(uv_items) - 0.1)
+fig.savefig(FIGURES_DIR / "unit_values_2024.png")
 plt.close(fig)
 
 # Проверка ресурсной гипотезы: пашня на человека против нормированного чистого экспорта (NEX)
