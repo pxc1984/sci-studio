@@ -824,10 +824,10 @@ for x, total, ave in zip(x_pos, bottom, plot_sub["AVE, % стоимости"]):
 ax.set_xticks(x_pos)
 ax.set_xticklabels(x_labels)
 ax.set_ylabel("Удельные расходы доступа, долл. на кг мёда")
-ax.set_ylim(0, 10.2)
+ax.set_ylim(0, max(bottom) * 1.16)
 ax.set_title("Полная стоимость доступа на рынок (C_access) при разном объёме поставки")
-ax.legend(frameon=False, fontsize=8, ncol=2, loc="upper right")
-fig.text(0.01, -0.03, "Источник: ставки Узбекистана (ЗСТ СНГ) и ЕС (17,3% + 50 п. п.) проверены на 24.11.2026; F, B, v заданы условно при цене $3/кг.", fontsize=8, color=MUTED)
+ax.legend(frameon=False, fontsize=8, ncol=2, loc="upper center", bbox_to_anchor=(0.5, -0.17))
+fig.text(0.01, -0.23, "Источник: ставки Узбекистана (ЗСТ СНГ) и ЕС (17,3% + 50 п. п.) проверены на 24.11.2026; F, B, v заданы условно при цене $3/кг.", fontsize=8, color=MUTED)
 fig.savefig(FIGURES_DIR / "access_cost_comparison.png")
 plt.close(fig)
 
