@@ -26,6 +26,7 @@
 \setbeamercolor{banner}{bg=steel, fg=white}
 
 \setbeamertemplate{navigation symbols}{}
+\def\slidesource{}
 \setbeamertemplate{frametitle}{%
   \nointerlineskip
   \begin{beamercolorbox}[wd=\paperwidth,sep=0.5em]{frametitle}%
@@ -33,13 +34,14 @@
   \end{beamercolorbox}%
 }
 \setbeamertemplate{footline}{%
-  \begin{beamercolorbox}[wd=\paperwidth,ht=2.2ex,dp=1.1ex,rightskip=4mm]{pageno}%
-    \hfill{\scriptsize\insertframenumber\,/\,\inserttotalframenumber}%
+  \begin{beamercolorbox}[wd=\paperwidth,ht=2.2ex,dp=1.2ex,leftskip=4mm,rightskip=4mm]{pageno}%
+    {\tiny\color{muted}\slidesource}\hfill{\scriptsize\insertframenumber\,/\,\inserttotalframenumber}%
   \end{beamercolorbox}%
+  \gdef\slidesource{}%
 }
 
 \emergencystretch=2em
-\newcommand{\source}[1]{\vfill{\footnotesize\color{muted}#1\par}}
+\newcommand{\source}[1]{\gdef\slidesource{#1}}
 \newcommand{\lead}[1]{{\color{steel}\bfseries #1\par}\smallskip}
 \input{notes_content}
 
@@ -99,6 +101,7 @@
   \par\smallskip
   \raggedright
   {\large\color{steel}\bfseries За 2018-2024 годы продажи РФ выросли с 4,67 до 7,31 млн долларов.\par}
+  \source{Источник: OEC/BACI, 2018–2024 годы, текущие доллары США.}
   \note{\NoteThree}
 \end{frame}
 
@@ -110,6 +113,7 @@
   \par\smallskip
   \raggedright
   {\large\color{steel}\bfseries RCA России равен 0,195: в 5 раз ниже мировой доли мёда в экспорте.\par}
+  \source{Источник: веб-выгрузка OEC, 2024 год. По горизонтали логарифмическая шкала, пунктир — RCA = 1.}
   \note{\NoteFour}
 \end{frame}
 
@@ -121,6 +125,7 @@
   \par\smallskip
   \raggedright
   {\large\color{steel}\bfseries США имеют 0,45 га пашни на человека, но остаются крупным чистым импортёром.\par}
+  \source{Источник: OEC и World Bank WDI, 2024 год. На графике логарифмические шкалы.}
   \note{\NoteFive}
 \end{frame}
 
@@ -132,6 +137,7 @@
   \par\smallskip
   \raggedright
   {\large\color{steel}\bfseries Кластеризация по росту, объёму и доходу дала три группы (силуэт 0,311).\par}
+  \source{Источник: OEC/BACI и World Bank WDI. Признаки кластеризации рассчитаны на 2018–2022 годах.}
   \note{\NoteSix}
 \end{frame}
 
@@ -186,6 +192,7 @@
   \par\smallskip
   \raggedright
   {\large\color{steel}\bfseries Узбекистан: 226,6 тыс. долл., Польша: 61,6 тыс. долл. Это не прогноз прибыли.\par}
+  \source{Источник: модель FE на панели российского экспорта, 2024 год.}
   \note{\NoteNine}
 \end{frame}
 
@@ -218,6 +225,7 @@
   \par\smallskip
   \raggedright
   {\large\color{steel}\bfseries При партии 20 тонн доступ стоит 0,305 долл./кг в Узбекистане и 2,969 долл./кг в Польше.\par}
+  \source{Источник: ставки Узбекистана (ЗСТ СНГ) и ЕС проверены на 24.11.2026; F, B, v условны при цене 3 долл./кг.}
   \note{\NoteEleven}
 \end{frame}
 

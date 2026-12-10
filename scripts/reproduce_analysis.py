@@ -268,7 +268,6 @@ ax2.set_ylim(0, 9.0)
 ax1.set_xticks(years_summary["Год"])
 ax1.set_title("Мировая торговля натуральным мёдом и экспорт России, 2018–2024")
 ax1.legend([bars, line[0]], ["Мир (левая шкала)", "Россия (правая шкала)"], loc="lower right", frameon=False, fontsize=12)
-fig.text(0.01, -0.03, "Источник: расчёты по OEC/BACI (trade_i_baci_a_17, HS2017 040900), текущие доллары США.", fontsize=9.5, color=MUTED)
 fig.savefig(FIGURES_DIR / "world_dynamics.png")
 plt.close(fig)
 
@@ -281,7 +280,6 @@ for i, (_, row) in enumerate(top_dest[::-1].iterrows()):
 ax.set_xlim(0, 2.65)
 ax.set_xlabel("Поставки из России, млн долл.")
 ax.set_title(f"Крупнейшие покупатели российского мёда в 2024 году (CR3 = {cr3_rus:.2f}%)")
-fig.text(0.01, -0.03, "Источник: расчёты по OEC/BACI, 2024 год. Три первых покупателя выделены акцентным цветом.", fontsize=9.5, color=MUTED)
 fig.savefig(FIGURES_DIR / "russia_destinations_2024.png")
 plt.close(fig)
 
@@ -315,10 +313,9 @@ ax.barh(rca_sorted["Страна"], rca_sorted["RCA 2024"], color=bar_colors, he
 ax.axvline(1.0, color="black", ls="--", lw=1, label="Порог выявленного преимущества (RCA = 1)")
 ax.set_xscale("log")
 ax.set_xlim(0.1, 120)
-ax.set_xlabel("Индекс Балассы RCA (логарифмическая шкала)")
+ax.set_xlabel("Индекс Балассы RCA")
 ax.set_title("Выявленное сравнительное преимущество в торговле мёдом, 2024")
 ax.legend(frameon=False, fontsize=8.5, loc="lower right")
-fig.text(0.01, -0.03, "Источник: веб-выгрузка OEC из работы недели 4. Значение ниже 1 означает отсутствие выявленной специализации.", fontsize=9.5, color=MUTED)
 fig.savefig(FIGURES_DIR / "rca_comparison.png")
 plt.close(fig)
 
@@ -349,10 +346,9 @@ if db_path.exists():
     ax.axhline(0, color=MUTED, ls="--", lw=0.9)
     ax.set_yscale("symlog", linthresh=0.1)
     ax.set_xscale("log")
-    ax.set_xlabel("Обеспеченность пашней, га на человека (логарифмическая шкала)")
+    ax.set_xlabel("Обеспеченность пашней, га на человека")
     ax.set_ylabel("NEX = (X - M) / (X + M)")
     ax.set_title("Пашня на человека и торговая позиция по мёду в 2024 году")
-    fig.text(0.01, -0.03, "Источник: trade_balance_honey_2024 (OEC) и World Bank WDI (AG.LND.ARBL.HA.PC). США и Новая Зеландия — иллюстрация исключений.", fontsize=9.5, color=MUTED)
     fig.savefig(FIGURES_DIR / "resource_vs_nex.png")
     plt.close(fig)
 
@@ -425,10 +421,9 @@ for _, row in markets.iterrows():
 ax.set_yscale("log")
 ax.axvline(0, color=LIGHT, lw=0.8)
 ax.set_xlabel("Рост импорта в 2018–2022, % в год")
-ax.set_ylabel("Импорт в 2022 году, млн долл. (лог. шкала)")
+ax.set_ylabel("Импорт в 2022 году, млн долл.")
 ax.set_title("Импортные рынки по росту и объёму закупок")
 ax.legend(frameon=False, fontsize=12, loc="upper right")
-fig.text(0.01, -0.03, "Источник: OEC/BACI и World Bank WDI. Кластер 2 состоит из одной Нигерии (эффект малой базы).", fontsize=9.5, color=MUTED)
 fig.savefig(FIGURES_DIR / "clusters_scatter.png")
 plt.close(fig)
 
@@ -593,7 +588,6 @@ ax.set_xlabel("Прогноз модели, млн долл. (сумма за 20
 ax.set_ylabel("Фактические поставки, млн долл.")
 ax.set_title("Гравитационная модель: крупнейшие потоки на тестовых годах 2023–2024")
 ax.legend(frameon=False, fontsize=8.5, loc="upper left")
-fig.text(0.01, -0.03, "Источник: расчёты по OEC/BACI. Модель систематически недооценивает сверхкрупные устойчивые связи.", fontsize=9.5, color=MUTED)
 fig.savefig(FIGURES_DIR / "gravity_actual_vs_predicted.png")
 plt.close(fig)
 
@@ -743,7 +737,6 @@ for i, (_, row) in enumerate(top10_plot.iterrows()):
 ax.set_xlabel("Положительный разрыв (оценка FE минус факт), тыс. долл.")
 ax.set_xlim(0, 265)
 ax.set_title("Топ-10 разрывов между оценкой FE и фактом, 2024")
-fig.text(0.01, -0.03, "Источник: расчёты по OEC/BACI и WDI. Разрыв отражает отклонение от модели и не является прогнозом прибыли.", fontsize=9.5, color=MUTED)
 fig.savefig(FIGURES_DIR / "panel_top10_gaps.png")
 plt.close(fig)
 
@@ -830,7 +823,6 @@ ax.set_ylabel("Удельные расходы доступа, долл. на к
 ax.set_ylim(0, max(bottom) * 1.16)
 ax.set_title("Удельная стоимость доступа при разном объёме поставки")
 ax.legend(frameon=False, fontsize=12, ncol=2, loc="upper center", bbox_to_anchor=(0.5, -0.17))
-fig.text(0.01, -0.23, "Источник: ставки Узбекистана (ЗСТ СНГ) и ЕС (17,3% + 50 п. п.) проверены на 24.11.2026; F, B, v заданы условно при цене $3/кг.", fontsize=9.5, color=MUTED)
 fig.savefig(FIGURES_DIR / "access_cost_comparison.png")
 plt.close(fig)
 
