@@ -1,0 +1,73 @@
+% Печатная версия заметок докладчика к финальной презентации (5 минут).
+% Сборка: XeLaTeX (2 прохода) из папки presentation/.
+\documentclass[12pt,a4paper]{article}
+\usepackage{fontspec}
+\IfFileExists{../article/fonts/cmunrm.otf}
+  {\setmainfont[Path=../article/fonts/,BoldFont=cmunbx.otf,ItalicFont=cmunti.otf,BoldItalicFont=cmunbi.otf,Ligatures=TeX]{cmunrm.otf}}
+  {\IfFontExistsTF{CMU Serif}{\setmainfont{CMU Serif}}{\setmainfont{DejaVu Serif}}}
+\newfontfamily\cyrillicfont[Path=../article/fonts/]{cmunss.otf}
+\usepackage{polyglossia}
+\setdefaultlanguage{russian}
+\setotherlanguage{english}
+\usepackage[left=22mm,right=22mm,top=20mm,bottom=20mm]{geometry}
+\usepackage{titlesec}
+\usepackage{xcolor}
+\definecolor{steel}{RGB}{47,93,124}
+\definecolor{graphite}{RGB}{34,40,49}
+\color{graphite}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{7pt}
+\titleformat{\section}{\large\bfseries\color{steel}}{\thesection.}{0.5em}{}
+\titlespacing*{\section}{0pt}{14pt}{4pt}
+
+\input{notes_content}
+
+\begin{document}
+\begin{center}
+  {\LARGE\bfseries\color{steel} Заметки докладчика к финальной презентации\par}
+  \vspace{2mm}
+  {\normalsize Экспортный потенциал российского натурального мёда (HS 040900)\par}
+  {\small 13 слайдов · суммарное время около 5 минут при спокойном темпе\par}
+\end{center}
+\vspace{2mm}
+
+\section{Титульный слайд (около 20 секунд)}
+\NoteOne
+
+\section{Проблема и вопрос исследования (около 30 секунд)}
+\NoteTwo
+
+\section{Мировой рынок и экспорт России (около 25 секунд)}
+\NoteThree
+
+\section{Выявленное сравнительное преимущество (около 30 секунд)}
+\NoteFour
+
+\section{Ресурсы и внутренний спрос (около 30 секунд)}
+\NoteFive
+
+\section{Кластеры импортных рынков (около 30 секунд)}
+\NoteSix
+
+\section{Мировая гравитационная модель (около 30 секунд)}
+\NoteSeven
+
+\section{Панель России и тест Хаусмана (около 30 секунд)}
+\NoteEight
+
+\section{Модельные разрывы в 2024 году (около 25 секунд)}
+\NoteNine
+
+\section{Тарифы и ветеринарный допуск (около 30 секунд)}
+\NoteTen
+
+\section{Удельная стоимость доступа (около 25 секунд)}
+\NoteEleven
+
+\section{Выводы и главное возражение (около 30 секунд)}
+\NoteTwelve
+
+\section{Завершение (около 10 секунд)}
+\NoteThirteen
+
+\end{document}

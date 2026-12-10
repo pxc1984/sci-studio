@@ -14,15 +14,19 @@ SLIDES_PDF := build/obzor_gtaic_top40_honey_slides.pdf
 PRES_TEX := presentation/final_presentation.tex
 PRES_PDF := build/final_presentation.pdf
 
+NOTES_TEX := presentation/speaker_notes.tex presentation/notes_content.tex
+NOTES_PDF := build/speaker_notes.pdf
+
 DB := db/case_honey.db
 
-.PHONY: all article slides presentation pdf clean distclean
+.PHONY: all article slides presentation notes pdf clean distclean
 
-all: article slides presentation
+all: article slides presentation notes
 
 article: $(ARTICLE_PDF)
 slides: $(SLIDES_PDF)
 presentation: $(PRES_PDF)
+notes: $(NOTES_PDF)
 
 # документы ищут figures/ и fonts/ относительно своей директории,
 # поэтому собираем из article/, review/ и presentation/ с выводом в ../build
@@ -36,14 +40,19 @@ $(SLIDES_PDF): $(SLIDES_TEX) $(wildcard article/figures/*.png)
 	cd review && xelatex -interaction=nonstopmode -halt-on-error -output-directory=$(BUILD) obzor_gtaic_top40_honey_slides.tex
 	cd review && xelatex -interaction=nonstopmode -halt-on-error -output-directory=$(BUILD) obzor_gtaic_top40_honey_slides.tex
 
-$(PRES_PDF): $(PRES_TEX) $(wildcard article/figures/*.png)
+$(PRES_PDF): $(PRES_TEX) presentation/notes_content.tex $(wildcard article/figures/*.png)
 	mkdir -p build
 	cd presentation && xelatex -interaction=nonstopmode -halt-on-error -output-directory=$(BUILD) final_presentation.tex
 	cd presentation && xelatex -interaction=nonstopmode -halt-on-error -output-directory=$(BUILD) final_presentation.tex
 
+$(NOTES_PDF): $(NOTES_TEX)
+	mkdir -p build
+	cd presentation && xelatex -interaction=nonstopmode -halt-on-error -output-directory=$(BUILD) speaker_notes.tex
+	cd presentation && xelatex -interaction=nonstopmode -halt-on-error -output-directory=$(BUILD) speaker_notes.tex
+
 pdf: all
 	mkdir -p $(PDF_DIR)
-	cp $(ARTICLE_PDF) $(SLIDES_PDF) $(PRES_PDF) $(PDF_DIR)/
+	cp $(ARTICLE_PDF) $(SLIDES_PDF) $(PRES_PDF) $(NOTES_PDF) $(PDF_DIR)/
 
 $(DB): data/raw/*.csv scripts/build_db.py
 	python3 scripts/build_db.py

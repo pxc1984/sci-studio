@@ -30,18 +30,20 @@ Makefile            Сборка статьи, презентаций, PDF и б
 ## Готовые документы
 
 - [Статья (PDF)](pdf/article.pdf) - итоговый отчёт по гайду LMS.
-- [Финальная презентация (PDF)](pdf/final_presentation.pdf) - 11 слайдов на 5 минут с заметками докладчика.
+- [Финальная презентация (PDF)](pdf/final_presentation.pdf) - 13 слайдов на 5 минут с крупными графиками и короткими тезисами.
+- [Заметки докладчика (PDF)](pdf/speaker_notes.pdf) - полный текст устного выступления и пояснения к графикам.
 - [Обзор отчёта GTAIC (PDF)](pdf/obzor_gtaic_top40_honey_slides.pdf) - сопоставление GTAIC с расчётами BACI.
 - [Ноутбук с расчётами](analysis/final_project.ipynb) - данные OEC/BACI и World Bank WDI, кластеризация, гравитационная и панельная модели, стоимость доступа.
 
 ## Сборка
 
 ```bash
-make            # собрать статью и обе презентации в build/
+make            # собрать статью, обе презентации и заметки докладчика в build/
 make pdf        # собрать документы и скопировать PDF в pdf/
 make article    # только статью -> build/article.pdf
 make slides     # только обзор GTAIC -> build/obzor_gtaic_top40_honey_slides.pdf
 make presentation # только финальную презентацию -> build/final_presentation.pdf
+make notes      # только заметки докладчика -> build/speaker_notes.pdf
 make db         # добавить новые CSV из data/raw/ в базу
 make clean      # убрать временные файлы LaTeX
 ```
