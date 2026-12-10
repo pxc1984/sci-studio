@@ -477,9 +477,15 @@ test = panel.loc[panel["Year"] >= 2023].copy()
 BASE_X = ["ln_gdp_exp", "ln_gdp_imp", "ln_dist"]
 
 gravity = LinearRegression().fit(train[BASE_X], train["ln_trade"])
+X_train = np.column_stack([np.ones(len(train)), train[BASE_X].to_numpy()])
+resid = train["ln_trade"].to_numpy() - gravity.predict(train[BASE_X])
+s2 = float((resid @ resid) / (len(train) - X_train.shape[1]))
+cov_gravity = s2 * np.linalg.inv(X_train.T @ X_train)
+se_gravity = np.sqrt(np.diag(cov_gravity))
 coef_gravity = pd.DataFrame({
     "Переменная": ["Константа"] + BASE_X,
     "Коэффициент": [gravity.intercept_] + list(gravity.coef_),
+    "Стандартная ошибка": se_gravity,
 })
 save_table(coef_gravity, "08_gravity_coefficients")
 print(f"Мировая панель: обучение N={len(train):,}, тест N={len(test):,}")
