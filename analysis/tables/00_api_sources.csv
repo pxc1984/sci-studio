@@ -1,0 +1,8 @@
+﻿URL,Дата получения,SHA256,Файл
+https://api.oec.world/tesseract/data.jsonrecords?cube=trade_i_baci_a_17&drilldowns=Year%2CExporter+Country%2CImporter+Country%2CHS6&measures=Trade+Value&locale=en&parents=false&include=HS6%3A1040900%3BYear%3A2018%2C2019%2C2020%2C2021%2C2022%2C2023%2C2024&limit=50000%2C0,2026-12-10T16:13:06+03:00,bfe35f4eff8dc5654c4f817654f24d880356c24a8062d736fe50919561ee8d07,404241dfdef13aacc2c664ed.json
+https://api.worldbank.org/v2/country/all/indicator/NY.GDP.PCAP.CD?format=json&date=2022%3A2022&per_page=20000,2026-12-10T16:13:09+03:00,167b9354adf4a0eb59af81968162060be7a672b18b6548e2f3b791f34a0f8533,ade75810a1e6fee740d00d8e.json
+https://api.worldbank.org/v2/country/all/indicator/NY.GDP.MKTP.CD?format=json&date=2018%3A2024&per_page=20000,2026-12-10T16:14:20+03:00,d474ccd884c5168df10d5474aaa9ce05f8add2e86d50d975f0402afb68f9aad6,8d8dced346dd5a5551264f11.json
+https://api.worldbank.org/v2/country/all/indicator/NY.GDP.PCAP.CD?format=json&date=2018%3A2024&per_page=20000,2026-12-10T16:14:20+03:00,4438ad245f9ac3214d00fc247738e32d4fd2f0ab31c15b290df1177c97a1da01,7844c78695bcbbda93fe085e.json
+https://api.worldbank.org/v2/country?format=json&per_page=400,2026-12-10T16:14:21+03:00,6de70e3e7ecb3496d0d3925b3cb6e28951a04eb6fcedfd3b9f87249357a9aa5a,0185d2a99a9b99c693ee7393.json
+https://api.worldbank.org/v2/country/all/indicator/SP.POP.TOTL?format=json&date=2018%3A2024&per_page=20000,2026-12-10T16:14:32+03:00,2370b46de2f7e6bda41c2992565636c77634dc5c293480c7866811337b594120,c5e9762f9fbbbeace02b4ebb.json
+https://api.worldbank.org/v2/country/all/indicator/PA.NUS.FCRF?format=json&date=2018%3A2024&per_page=20000,2026-12-10T16:14:33+03:00,c42a0d5672c946301a0f8447146ad94a1506b3c7f115a292c24e98726fffc1f9,b3ebf5fb92426a45a52b196c.json
