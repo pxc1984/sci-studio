@@ -1,0 +1,76 @@
+% Печатная версия заметок докладчика к финальной презентации (5 минут).
+% Сборка: XeLaTeX (2 прохода) из папки presentation/.
+\documentclass[12pt,a4paper]{article}
+\usepackage{fontspec}
+\IfFileExists{../../article/fonts/cmunrm.otf}
+  {\setmainfont[Path=../../article/fonts/,BoldFont=cmunbx.otf,ItalicFont=cmunti.otf,BoldItalicFont=cmunbi.otf,Ligatures=TeX]{cmunrm.otf}}
+  {\IfFontExistsTF{CMU Serif}{\setmainfont{CMU Serif}}{\setmainfont{DejaVu Serif}}}
+\newfontfamily\cyrillicfont[Path=../../article/fonts/]{cmunss.otf}
+\usepackage{polyglossia}
+\setdefaultlanguage{russian}
+\setotherlanguage{english}
+\usepackage[left=22mm,right=22mm,top=20mm,bottom=20mm]{geometry}
+\usepackage{titlesec}
+\usepackage{xcolor}
+\definecolor{steel}{RGB}{47,93,124}
+\definecolor{graphite}{RGB}{34,40,49}
+\color{graphite}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{7pt}
+\titleformat{\section}{\large\bfseries\color{steel}}{\thesection.}{0.5em}{}
+\titlespacing*{\section}{0pt}{14pt}{4pt}
+
+\input{notes_content_v9}
+
+\begin{document}
+\begin{center}
+  {\LARGE\bfseries\color{steel} Заметки докладчика к финальной презентации\par}
+  \vspace{2mm}
+  {\normalsize Экспортный потенциал российского натурального мёда (HS 040900)\par}
+  {\small 14 слайдов · около 5 минут\par}
+\end{center}
+\vspace{2mm}
+
+\section{Титульный слайд (20 секунд)}
+\NoteOne
+
+\section{Проблема и вопрос исследования (20 секунд)}
+\NoteTwo
+
+\section{Мировой рынок и экспорт России (25 секунд)}
+\NoteThree
+
+\section{Выявленное сравнительное преимущество (15 секунд)}
+\NoteFour
+
+\section{Ресурсы и внутренний спрос (20 секунд)}
+\NoteFive
+
+\section{Кластеры импортных рынков (20 секунд)}
+\NoteSix
+
+\section{Мировая гравитационная модель (20 секунд)}
+\NoteSeven
+
+\section{Панель России и тест Хаусмана (15 секунд)}
+\NoteEight
+
+\section{Модельные разрывы в 2024 году (20 секунд)}
+\NoteNine
+
+\section{Тарифы и ветеринарный допуск (20 секунд)}
+\NoteTen
+
+\section{Конкуренты и цены в Узбекистане (25 секунд)}
+\NoteEleven
+
+\section{Порог цены для фасовки (35 секунд)}
+\NoteTwelve
+
+\section{Пилот и повторный заказ (35 секунд)}
+\NotePilot
+
+\section{Завершение (10 секунд)}
+\NoteThirteen
+
+\end{document}

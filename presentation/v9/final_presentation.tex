@@ -1,0 +1,275 @@
+% Финальная презентация итоговой статьи на 5 минут (курс «Поиск экспортных рынков»).
+% Сборка: XeLaTeX (2 прохода). Правила вёрстки: один вертикальный поток, без списков и колонок.
+% На слайдах с графиками - только заголовок, крупный график и одна строка вывода; разбор в заметках.
+\documentclass[aspectratio=169,12pt]{beamer}
+
+\usepackage{fontspec}
+\setsansfont[Path=../../article/fonts/]{cmunss.otf}
+\newfontfamily\cyrillicfont[Path=../../article/fonts/]{cmunss.otf}
+\newfontfamily\cyrillicfonttt[Path=../../article/fonts/]{cmuntt.otf}
+\usepackage{polyglossia}
+\setdefaultlanguage{russian}
+\setotherlanguage{english}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{graphicx}
+\graphicspath{{../../article/figures/}}
+
+\definecolor{steel}{RGB}{47,93,124}
+\definecolor{graphite}{RGB}{34,40,49}
+\definecolor{muted}{RGB}{105,113,122}
+
+\setbeamercolor{structure}{fg=steel}
+\setbeamercolor{normal text}{fg=graphite, bg=white}
+\setbeamercolor{frametitle}{bg=steel, fg=white}
+\setbeamercolor{pageno}{fg=muted}
+\setbeamercolor{banner}{bg=steel, fg=white}
+
+\setbeamertemplate{navigation symbols}{}
+\def\slidesource{}
+\setbeamertemplate{frametitle}{%
+  \nointerlineskip
+  \begin{beamercolorbox}[wd=\paperwidth,sep=0.5em]{frametitle}%
+    \hspace*{0.45cm}{\bfseries\fontsize{18}{22}\selectfont\insertframetitle}%
+  \end{beamercolorbox}%
+}
+\setbeamertemplate{footline}{%
+  \begin{beamercolorbox}[wd=\paperwidth,ht=2.2ex,dp=1.2ex,leftskip=4mm,rightskip=4mm]{pageno}%
+    {\tiny\color{muted}\slidesource}\hfill{\scriptsize\insertframenumber\,/\,\inserttotalframenumber}%
+  \end{beamercolorbox}%
+  \gdef\slidesource{}%
+}
+
+\emergencystretch=2em
+\newcommand{\source}[1]{\gdef\slidesource{#1}}
+\newcommand{\lead}[1]{{\color{steel}\bfseries #1\par}\smallskip}
+\input{notes_content_v9}
+
+\title{Экспортный потенциал российского натурального мёда}
+\author{Сапунова Юлия, Мамаев Игорь, Маковский Богдан, Чеглова Ирина, Белявцева Виктория}
+\date{Декабрь 2026 г.}
+
+\begin{document}
+
+% ── 1. Титульный слайд ───────────────────────────────────────────────────────
+\begin{frame}[plain]
+  \centering
+  \vspace{3mm}
+  {\small Центральный университет · курс «Поиск экспортных рынков»\par}
+  \vfill
+  \noindent\makebox[\textwidth][c]{%
+    \begin{beamercolorbox}[wd=0.92\paperwidth,center,rounded=true,sep=12pt]{banner}%
+      {\bfseries\fontsize{20}{25}\selectfont Экспортный потенциал российского натурального мёда\par}
+      \vspace{2mm}
+      {\normalsize Польша и Узбекистан: от выбора рынка к расчёту партии (\mbox{HS 040900})\par}
+    \end{beamercolorbox}%
+  }\par
+  \vfill
+  {\small \mbox{Сапунова Юлия} · \mbox{Мамаев Игорь} · \mbox{Маковский Богдан} · \mbox{Чеглова Ирина} · \mbox{Белявцева Виктория}\par}
+  {\small Научный руководитель: Михаил Фролов\par}
+  \vspace{2mm}
+  \note{\NoteOne}
+\end{frame}
+
+% ── 2. Проблема и вопрос ─────────────────────────────────────────────────────
+\begin{frame}[t]
+  \frametitle{Российский мёд растёт, но покупатели сконцентрированы}
+  \lead{Экспорт за 2018-2024 годы вырос на 56,7\%, до 7,31 млн долларов, но 61,86\% идёт в три страны.}
+  \smallskip
+  {\small\renewcommand{\arraystretch}{1.05}
+  \begin{tabular}{@{}lr@{}}
+    \toprule
+    Покупатель российского мёда, 2024 год & Поставки, млн долл. (доля) \\
+    \midrule
+    Словакия & 1,947 (26,62\%) \\
+    Сербия & 1,346 (18,41\%) \\
+    Китай & 1,232 (16,84\%) \\
+    Казахстан и Узбекистан вместе & 1,222 (16,71\%) \\
+    \bottomrule
+  \end{tabular}\par}
+  \medskip
+  Россия даёт лишь 0,32\% мировой торговли (38-е место). Где ещё стоит проверить спрос и что помешает поставке?
+  \source{Источник: расчёты по OEC/BACI, HS2017 040900, 25 219 двусторонних потоков за 2018–2024 годы.}
+  \note{\NoteTwo}
+\end{frame}
+
+% ── 3. Мировой рынок ─────────────────────────────────────────────────────────
+\begin{frame}[t]
+  \frametitle{Мировая торговля сжимается, а экспорт России восстанавливается}
+  \centering
+  \includegraphics[height=0.54\textheight]{world_dynamics.png}
+  \par\smallskip
+  \raggedright
+  {\large\color{steel}\bfseries Экспорт РФ утроился в тоннах. Стоимость килограмма упала с 2,59 до 1,32 долл.\par}
+  \source{Источник: OEC/BACI, 2018–2024 годы, текущие доллары США.}
+  \note{\NoteThree}
+\end{frame}
+
+% ── 4. Специализация RCA ─────────────────────────────────────────────────────
+\begin{frame}[t]
+  \frametitle{Выявленного преимущества в мёде у России нет}
+  \centering
+  \includegraphics[height=0.54\textheight]{rca_comparison.png}
+  \par\smallskip
+  \raggedright
+  {\large\color{steel}\bfseries RCA России равен 0,195: в 5 раз ниже мировой доли мёда в экспорте.\par}
+  \source{Источник: веб-выгрузка OEC, 2024 год. По горизонтали логарифмическая шкала, пунктир — RCA = 1.}
+  \note{\NoteFour}
+\end{frame}
+
+% ── 5. Ресурсы и спрос ───────────────────────────────────────────────────────
+\begin{frame}[t]
+  \frametitle{Пашня помогает экспорту, но крупный спрос перекрывает ресурсы}
+  \centering
+  \includegraphics[height=0.54\textheight]{resource_vs_nex.png}
+  \par\smallskip
+  \raggedright
+  {\large\color{steel}\bfseries США имеют 0,45 га пашни на человека, но остаются крупным чистым импортёром.\par}
+  \source{Источник: OEC и World Bank WDI, 2024 год. На графике логарифмические шкалы.}
+  \note{\NoteFive}
+\end{frame}
+
+% ── 6. Кластеры рынков ───────────────────────────────────────────────────────
+\begin{frame}[t]
+  \frametitle{Тридцать импортных рынков делятся на три группы}
+  \centering
+  \includegraphics[height=0.54\textheight]{clusters_scatter.png}
+  \par\smallskip
+  \raggedright
+  {\large\color{steel}\bfseries Кластеризация по росту, объёму и доходу дала три группы (силуэт 0,311).\par}
+  \source{Источник: OEC/BACI и World Bank WDI. Признаки кластеризации рассчитаны на 2018–2022 годах.}
+  \note{\NoteSix}
+\end{frame}
+
+% ── 7. Мировая гравитационная модель ─────────────────────────────────────────
+\begin{frame}[t]
+  \frametitle{Гравитационная модель ошибается на крупных маршрутах}
+  \lead{Потоки растут с ВВП и падают с расстоянием, но на тесте 2023-2024 годов выигрыш у медианы минимален.}
+  \smallskip
+  {\small\renewcommand{\arraystretch}{1.15}
+  \begin{tabular}{@{}lrr@{}}
+    \toprule
+    Переменная (обучение 2018–2022, N = 17 061) & Коэффициент & Станд. ошибка \\
+    \midrule
+    Логарифм ВВП экспортёра & 0,5196 & 0,0142 \\
+    Логарифм ВВП импортёра & 0,4988 & 0,0118 \\
+    Логарифм расстояния & $-0,8393$ & 0,0251 \\
+    \bottomrule
+  \end{tabular}\par}
+  \medskip
+  MAE модели 0,614 млн долл. против 0,619 у медианы. Поставки Индии в США в 145,65 млн долл. модель оценила в 0,10 млн.
+  \source{Источник: расчёты по OEC/BACI и WDI. Обратное преобразование через экспоненту; $R^2$ в логарифмах равен 0,134.}
+  \note{\NoteSeven}
+\end{frame}
+
+% ── 8. Панель России: выбор FE ───────────────────────────────────────────────
+\begin{frame}[t]
+  \frametitle{Тест Хаусмана выбрал фиксированные эффекты}
+  \lead{Особенности стран связаны с регрессорами, поэтому случайные эффекты отклонены.}
+  \smallskip
+  {\small\renewcommand{\arraystretch}{1.15}
+  \begin{tabular}{@{}lrrr@{}}
+    \toprule
+    Показатель (49 стран) & Pooled OLS & FE (страны, годы) & RE \\
+    \midrule
+    Логарифм ВВП & $-0,9586^{***}$ & $4,1708^{*}$ & $-0,1954$ \\
+    Логарифм населения & $1,7548^{***}$ & $-16,4162$ & $0,9322^{**}$ \\
+    Обменный курс & $0,000066$ & $0,001552^{***}$ & $0,000359^{***}$ \\
+    MAE в выборке, тыс. долл. & 157,0 & 104,6 & 116,4 \\
+    \bottomrule
+  \end{tabular}\par}
+  \medskip
+  Тест Хаусмана: $H = 12{,}04$ ($p = 0{,}0072$), тест Мундлака: $p = 0{,}0012$. Панель показывает связи, а не причинные эффекты.
+  \source{Источник: расчёты по OEC/BACI и WDI. Кластерные стандартные ошибки приведены в статье.}
+  \note{\NoteEight}
+\end{frame}
+
+% ── 9. Модельные разрывы ─────────────────────────────────────────────────────
+\begin{frame}[t]
+  \frametitle{Максимальный разрыв модель нашла в Узбекистане}
+  \centering
+  \includegraphics[height=0.54\textheight]{panel_top10_gaps.png}
+  \par\smallskip
+  \raggedright
+  {\large\color{steel}\bfseries Узбекистан: 226,6 тыс. долл., Польша: 61,6 тыс. долл. Разрыв измеряет отклонение от модели.\par}
+  \source{Источник: модель FE на панели российского экспорта, 2024 год.}
+  \note{\NoteNine}
+\end{frame}
+
+% ── 10. Условия доступа ──────────────────────────────────────────────────────
+\begin{frame}[t]
+  \frametitle{Тарифная проверка перевернула сравнение рынков}
+  \lead{Для российского мёда: 0\% в Узбекистане при подтверждении происхождения, 67,3\% в Польше.}
+  \smallskip
+  {\small\renewcommand{\arraystretch}{1.04}
+  \begin{tabular}{@{}p{2.5cm}p{4.9cm}p{4.9cm}@{}}
+    \toprule
+    Критерий & Узбекистан & Польша (ЕС) \\
+    \midrule
+    Пошлина для РФ & 0\% по ЗСТ СНГ (для третьих стран 10\%) & 17,3\% базовый тариф плюс 50\,п.\,п. с 20.07.2025 \\
+    Контроль & Ветеринарный допуск и сертификат партии & Допуск предприятия, HON, TRACES и SENT \\
+    Не установлено & Стоимость испытаний конкретного предприятия & Допуск российского предприятия к выгрузке в ЕС \\
+    \bottomrule
+  \end{tabular}\par}
+  \smallskip
+  Без ветеринарного допуска предприятия поставка невозможна, но в Польше главный барьер - тариф.
+  \source{Источники: ст. 300 Таможенного кодекса РУз; Регламент ЕС 2025/1227; материалы ГИВИ Польши.}
+  \note{\NoteTen}
+\end{frame}
+
+% ── 11. Конкуренция и цены ───────────────────────────────────────────────────
+\begin{frame}[t]
+  \frametitle{Казахстан дал 72\% импорта мёда}
+  \vfill
+  {\Large\bfseries\color{steel}0,80 долл./кг\par}
+  Средняя стоимость импорта из Казахстана в 2025 году.
+  \vfill
+  {\Large\bfseries\color{steel}1,09 долл./кг\par}
+  Средняя стоимость импорта из России в 2025 году.
+  \vfill
+  {\Large\bfseries\color{steel}11,55 долл./кг\par}
+  Розничный ценник в Tegen за килограмм в пересчёте.
+  \vfill
+  \source{Источники: WITS / UN Comtrade (Узбекистан, 2025), Tegen и ЦБ Узбекистана (10.12.2026).}
+  \note{\NoteEleven}
+\end{frame}
+
+% ── 12. Экономика партии ─────────────────────────────────────────────────────
+\begin{frame}[t]
+  \frametitle{Сколько должна добавить фасовка}
+  \vfill
+  \lead{Для 20 т нужно около 40 тысяч банок по 500 г.}
+  \vfill
+  {\large\bfseries\color{steel}57--59 руб./кг\par}
+  Банка с крышкой и этикеткой.
+  \vfill
+  {\large\bfseries\color{steel}9,21 руб./кг\par}
+  Ориентир фрахта из Уфы.
+  \vfill
+  Лабораторный пакет из пяти показателей: около 0,23 руб./кг при одной пробе на 20 тонн.
+  \source{Тара, лаборатория и фрахт: открытые коммерческие прайсы, 10.12.2026. Прочие расходы не включены. Порог цены — сценарная формула; закупочная цена не опубликована.}
+  \note{\NoteTwelve}
+\end{frame}
+
+% ── 13. Условия пилота ──────────────────────────────────────────────────────
+\begin{frame}[t]
+  \frametitle{В Узбекистане стоит начать с пилота}
+  \vfill
+  \lead{Два предложения на один мёд: наливом и в банке 500 г.}
+  \vfill
+  Согласовать с импортёром цену, выкуп и условия приёмки. Подтвердить допуск производителя.
+  \vfill
+  Отгрузить согласованный пилот. Увеличить объём после повторного заказа и сверки маржи.
+  \vfill
+  \source{Пример канала: портал поставщиков Korzinka. Закупочные цены сети не опубликованы.}
+  \note{\NotePilot}
+\end{frame}
+
+% ── 14. Финальный слайд ──────────────────────────────────────────────────────
+\begin{frame}[c]
+  \centering
+  {\LARGE\bfseries\color{steel} Спасибо за внимание!\par}
+  \note{\NoteThirteen}
+\end{frame}
+
+\end{document}
