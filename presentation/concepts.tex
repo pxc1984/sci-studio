@@ -1,0 +1,98 @@
+% Два вводных слайда к разделу моделей: гравитация и панельные FE/RE.
+% Тёмный визуальный стиль, минимум текста; объяснение — в заметках докладчика.
+\begingroup
+\setbeamercolor{background canvas}{bg=navy}
+
+% ---------- 6: гравитационная модель ----------
+\begin{frame}[plain]
+  \setslide{6}
+  \begin{tikzpicture}[remember picture,overlay]
+    \node[anchor=north west,text=white,font=\fontsize{20}{24}\selectfont\bfseries]
+      at ([xshift=0.6cm,yshift=-0.35cm]current page.north west) {Почему страны торгуют?};
+    \node[anchor=north west,text=white!65,font=\small]
+      at ([xshift=0.62cm,yshift=-1.15cm]current page.north west) {Гравитационная модель: размер экономик и расстояние};
+    \node[anchor=south east,text=white!45,font=\scriptsize]
+      at ([xshift=-0.55cm,yshift=0.35cm]current page.south east) {6 / 18};
+    \node[anchor=south west,text=white!45,font=\scriptsize]
+      at ([xshift=0.6cm,yshift=0.35cm]current page.south west) {Как это работает};
+  \end{tikzpicture}
+
+  \vspace{6mm}
+  \centering
+  \begin{tikzpicture}[x=1cm,y=1cm]
+    % две экономики
+    \fill[conceptblue] (-4.2,0.2) circle (1.15);
+    \node[white,font=\small\bfseries] at (-4.2,0.2) {Россия};
+    \node[white!70,font=\scriptsize] at (-4.2,-1.35) {ВВП $Y_i$};
+
+    \fill[conceptbrown] (4.1,0.2) circle (0.82);
+    \node[white,font=\scriptsize\bfseries] at (4.1,0.2) {покупатель};
+    \node[white!70,font=\scriptsize] at (4.1,-0.95) {ВВП $Y_j$};
+
+    % расстояние
+    \draw[<->,white!55,line width=0.8pt,dashed] (-3.0,0.2) -- (3.25,0.2);
+    \node[white!70,font=\scriptsize,fill=navy,inner sep=2pt] at (0.1,0.2) {расстояние $D_{ij}$};
+
+    % поток
+    \draw[->,conceptyellow,line width=3pt] (-2.8,1.55) to[bend left=14] (3.0,1.55);
+    \node[conceptyellow,font=\small\bfseries,fill=navy,inner sep=2pt] at (0.1,2.05) {торговля $T_{ij}$};
+
+    % формула
+    \node[white,font=\Large] at (0,-2.35) {$T_{ij}=G\cdot\dfrac{Y_i\,Y_j}{D_{ij}^{\,2}}$};
+    \node[white!60,font=\scriptsize] at (0,-3.25) {больше экономики "--- сильнее поток;\quad дальше "--- слабее};
+  \end{tikzpicture}
+  \note{\NoteGravity}
+\end{frame}
+
+% ---------- 7: FE и RE ----------
+\begin{frame}[plain]
+  \setslide{7}
+  \begin{tikzpicture}[remember picture,overlay]
+    \node[anchor=north west,text=white,font=\fontsize{20}{24}\selectfont\bfseries]
+      at ([xshift=0.6cm,yshift=-0.35cm]current page.north west) {Панель: FE и RE};
+    \node[anchor=north west,text=white!65,font=\small]
+      at ([xshift=0.62cm,yshift=-1.15cm]current page.north west) {Одни и те же страны за несколько лет};
+    \node[anchor=south east,text=white!45,font=\scriptsize]
+      at ([xshift=-0.55cm,yshift=0.35cm]current page.south east) {7 / 18};
+    \node[anchor=south west,text=white!45,font=\scriptsize]
+      at ([xshift=0.6cm,yshift=0.35cm]current page.south west) {Как это работает};
+  \end{tikzpicture}
+
+  \vspace{5mm}
+  \centering
+  \begin{tikzpicture}[x=1cm,y=1cm]
+    % сетка панели
+    \draw[white!25] (0,0) rectangle (8.2,3.4);
+    \foreach \x/\year in {0.8/2018,2.0/2019,3.2/2020,4.4/2021,5.6/2022,6.8/2023,7.8/2024}
+      \node[white!45,font=\tiny] at (\x,-0.3) {\year};
+    \foreach \y in {0.65,1.7,2.75}
+      \draw[white!12] (0,\y) -- (8.2,\y);
+
+    % три страны: точки
+    \foreach \x/\ya/\yb/\yc in {0.8/0.55/1.35/2.45, 2.0/0.8/1.9/2.9, 3.2/0.6/1.5/2.6,
+                                4.4/0.9/1.8/3.0, 5.6/0.7/2.1/2.8, 6.8/1.0/1.6/3.1, 7.8/0.75/2.2/2.7}{
+      \fill[white!35] (\x,\ya) circle (0.055);
+      \fill[white!35] (\x,\yc) circle (0.055);
+      \fill[conceptblue] (\x,\yb) circle (0.075);
+    }
+    % линия выделенной страны (within-вариация)
+    \draw[conceptblue,line width=1.6pt]
+      (0.8,1.35) -- (2.0,1.9) -- (3.2,1.5) -- (4.4,1.8) -- (5.6,2.1) -- (6.8,1.6) -- (7.8,2.2);
+    % средние
+    \draw[conceptbrown,dashed,line width=1pt] (0,1.65) -- (8.2,1.65);
+    \node[conceptbrown,font=\tiny,anchor=south east] at (8.1,1.7) {общее среднее};
+
+    % подписи-аннотации
+    \node[anchor=south west,text=white!80,font=\scriptsize,align=left,text width=3.7cm] at (0.15,3.55)
+      {\textbf{FE}: страна против самой себя\\[1pt]{\color{white!55}\tiny убирает неизменные различия}};
+    \node[anchor=south east,text=white!80,font=\scriptsize,align=right,text width=3.7cm] at (8.05,3.55)
+      {\textbf{RE}: страна тянется к среднему\\[1pt]{\color{white!55}\tiny если различия случайны}};
+
+    % формулы
+    \node[white,font=\small,anchor=west] at (0,-1.25) {FE:\quad $y_{it}-\bar{y}_i=\beta\,(x_{it}-\bar{x}_i)+\varepsilon_{it}$};
+    \node[white,font=\small,anchor=west] at (0,-2.1) {RE:\quad $\alpha_i\sim N(\alpha,\sigma_\alpha^2)$};
+  \end{tikzpicture}
+  \note{\NotePanel}
+\end{frame}
+
+\endgroup

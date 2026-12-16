@@ -26,6 +26,9 @@
 \definecolor{teal}{RGB}{25,100,98}
 \definecolor{muted}{RGB}{118,128,140}
 \definecolor{linegray}{RGB}{214,220,226}
+\definecolor{conceptblue}{RGB}{88,196,221}
+\definecolor{conceptbrown}{RGB}{176,140,90}
+\definecolor{conceptyellow}{RGB}{240,200,105}
 
 \setbeamercolor{normal text}{fg=ink,bg=white}
 \setbeamercolor{structure}{fg=navy}
@@ -55,7 +58,7 @@
 
 \newcounter{slideno}
 \newcounter{slidetotal}
-\setcounter{slidetotal}{16}
+\setcounter{slidetotal}{18}
 \newif\ifappmode
 \appmodefalse
 \newcommand{\setslide}[1]{\setcounter{slideno}{#1}}
@@ -90,9 +93,9 @@
     \hspace{0.55cm}%
     \begin{minipage}[b]{\dimexpr\paperwidth-2.5cm\relax}
       \tiny
-      \begin{tabular}{@{}p{1.9cm}@{\hspace{0.15cm}}p{2.9cm}@{\hspace{0.15cm}}p{3.3cm}@{\hspace{0.15cm}}p{2.6cm}@{\hspace{0.15cm}}p{1.7cm}@{}}
-        \seclab{1}{Постановка} & \seclab{2}{Мировой рынок} & \seclab{3}{Модели и страна} & \seclab{4}{Проверка спроса} & \seclab{5}{Приложение} \\
-        \fnum{2} & \fnum{3}\fnum{4}\fnum{5} & \fnum{6}\fnum{7}\fnum{8}\fnum{9}\fnum{10}\fnum{11}\fnum{12} & \fnum{13}\fnum{14}\fnum{15}\fnum{16} & \\
+      \begin{tabular}{@{}p{1.65cm}@{\hspace{0.12cm}}p{2.35cm}@{\hspace{0.12cm}}p{2.1cm}@{\hspace{0.12cm}}p{2.55cm}@{\hspace{0.12cm}}p{2.2cm}@{\hspace{0.12cm}}p{1.65cm}@{}}
+        \seclab{1}{Постановка} & \seclab{2}{Мировой рынок} & \seclab{3}{Как это работает} & \seclab{4}{Модели и страна} & \seclab{5}{Проверка спроса} & \seclab{6}{Приложение} \\
+        \fnum{2} & \fnum{3}\fnum{4}\fnum{5} & \fnum{6}\fnum{7} & \fnum{8}\fnum{9}\fnum{10}\fnum{11}\fnum{12}\fnum{13}\fnum{14} & \fnum{15}\fnum{16}\fnum{17}\fnum{18} & {\color{muted}П1--23} \\
       \end{tabular}
     \end{minipage}%
     \hfill
@@ -144,10 +147,11 @@
   \vspace{5mm}
   \tocitem{1}{Постановка задачи}
   \tocitem{2}{Мировой рынок}
-  \tocitem{3}{Модели и выбор страны}
-  \tocitem{4}{Проверка спроса}
+  \tocitem{3}{Как это работает}
+  \tocitem{4}{Модели и выбор страны}
+  \tocitem{5}{Проверка спроса}
   \vspace{4mm}
-  \tocitem{5}{Приложение}
+  \tocitem{6}{Приложение}
   \vfill
   {\color{linegray}\hrule height 0.4pt}
   \vspace{2mm}
@@ -235,12 +239,15 @@
   \note{\NoteFive}
 \end{frame}
 
-\section{Модели и выбор страны}
-\divider{Модели и выбор страны}{Гравитация, панель и проверка Узбекистана}
+\section{Как это работает}
+\divider{Как это работает}{Сначала интуиция: гравитация и панель}
+\input{concepts}
 
-% ---------- 6 ----------
+\section{Модели и выбор страны}
+
+% ---------- 8 ----------
 \begin{frame}[t]
-  \setslide{6}
+  \setslide{8}
   \frametitle{Что определяет объем торговли между двумя странами?}
   \vspace{1mm}
   \lead{Мировая гравитационная модель: 17\,061 положительный поток за 2018--2022 годы.\par}
@@ -260,9 +267,9 @@
   \note{\NoteSix}
 \end{frame}
 
-% ---------- 7 ----------
+% ---------- 9 ----------
 \begin{frame}[t]
-  \setslide{7}
+  \setslide{9}
   \frametitle{Как учесть особенности каждого покупателя?}
   \vspace{1mm}
   \lead{227 наблюдений по 49 импортерам. Ошибка внутри выборки.\par}
@@ -282,11 +289,9 @@
   \note{\NoteSeven}
 \end{frame}
 
-\section{Модели и выбор страны}
-
-% ---------- 8 ----------
+% ---------- 10 ----------
 \begin{frame}[t]
-  \setslide{8}
+  \setslide{10}
   \frametitle{Узбекистан опережает Венгрию и Польшу по разрыву между оценкой и фактом}
   \vspace{1mm}
   \begin{columns}[c]
@@ -302,9 +307,9 @@
   \note{\NoteEight}
 \end{frame}
 
-% ---------- 9 ----------
+% ---------- 11 ----------
 \begin{frame}[t]
-  \setslide{9}
+  \setslide{11}
   \frametitle{Импорт меда вырос на 59\%, а закупки из России упали на 54\%}
   \vspace{1mm}
   {\small Импорт меда в Узбекистан, тыс. долл. США\par}
@@ -325,9 +330,9 @@
   \note{\NoteNine}
 \end{frame}
 
-% ---------- 10 ----------
+% ---------- 12 ----------
 \begin{frame}[t]
-  \setslide{10}
+  \setslide{12}
   \frametitle{Можно ли доверять первому месту Узбекистана?}
   \vspace{1mm}
   \lead{Одна и та же панель по России, 2024 год. Меняется только спецификация FE.\par}
@@ -349,9 +354,9 @@
   \note{\NoteTen}
 \end{frame}
 
-% ---------- 11 ----------
+% ---------- 13 ----------
 \begin{frame}[t]
-  \setslide{11}
+  \setslide{13}
   \frametitle{Почему Узбекистан все еще стоит проверить?}
   \vspace{2mm}
   {\small\color{muted} Три факта, которые пережили проверку\par}
@@ -368,9 +373,9 @@
   \note{\NoteEleven}
 \end{frame}
 
-% ---------- 12 ----------
+% ---------- 14 ----------
 \begin{frame}[t]
-  \setslide{12}
+  \setslide{14}
   \frametitle{Что меняется при поставке в Польшу или Венгрию?}
   \vspace{1mm}
   {\small Тариф ЕС, код 0409 00 00, с 20 июля 2025 года\par}
@@ -395,9 +400,9 @@
 \section{Проверка спроса}
 \divider{Проверка спроса}{Фасовка, магазины и пробная партия}
 
-% ---------- 13 ----------
+% ---------- 15 ----------
 \begin{frame}[t]
-  \setslide{13}
+  \setslide{15}
   \frametitle{Купят ли в Узбекистане российский мед в банках?}
   \vspace{2mm}
   \begin{tabularx}{0.95\textwidth}{XX}
@@ -415,9 +420,9 @@
   \note{\NoteThirteen}
 \end{frame}
 
-% ---------- 14 ----------
+% ---------- 16 ----------
 \begin{frame}[t]
-  \setslide{14}
+  \setslide{16}
   \frametitle{Сколько должен доплатить импортер за фасовку?}
   \vspace{1mm}
   \lead{Дополнительные затраты при переходе с опта на банки по 500 г. Расчет для 20 тонн.\par}
@@ -438,9 +443,9 @@
   \note{\NoteFourteen}
 \end{frame}
 
-% ---------- 15 ----------
+% ---------- 17 ----------
 \begin{frame}[t]
-  \setslide{15}
+  \setslide{17}
   \frametitle{Сколько банок должен продать каждый магазин?}
   \vspace{2mm}
   {\small Сценарий: 20 тонн "--- это 40\,000 банок по 500 г; срок продажи "--- 90 дней.\par}
@@ -460,9 +465,9 @@
   \note{\NoteFifteen}
 \end{frame}
 
-% ---------- 16 ----------
+% ---------- 18 ----------
 \begin{frame}[t]
-  \setslide{16}
+  \setslide{18}
   \frametitle{Начнем с 250 кг в Узбекистане при согласованной цене}
   \vspace{1mm}
   {\small\color{muted} Предложение команды. Размер теста и сроки выбраны для проверки спроса.\par}

@@ -19,7 +19,7 @@ SLIDES_TEX := review/obzor_gtaic_top40_honey_slides.tex
 SLIDES_PDF := build/obzor_gtaic_top40_honey_slides.pdf
 
 PRES_TEX := presentation/final_presentation.tex
-PRES_DEPS := $(PRES_TEX) presentation/appendix.tex presentation/notes_content.tex $(wildcard article/figures/*.png)
+PRES_DEPS := $(PRES_TEX) presentation/appendix.tex presentation/concepts.tex presentation/notes_content.tex $(wildcard article/figures/*.png)
 PRES_PDF := build/final_presentation.pdf
 
 NOTES_TEX := presentation/speaker_notes.tex
@@ -75,7 +75,7 @@ $(PRES_PDF): $(PRES_DEPS)
 
 presentation-home: $(PRES_DEPS)
 	ssh $(REMOTE) 'rm -rf $(REMOTE_DIR) && mkdir -p $(REMOTE_DIR)/presentation $(REMOTE_DIR)/article'
-	rsync -az presentation/final_presentation.tex presentation/appendix.tex presentation/notes_content.tex \
+	rsync -az presentation/final_presentation.tex presentation/appendix.tex presentation/concepts.tex presentation/notes_content.tex \
 	  $(REMOTE):$(REMOTE_DIR)/presentation/
 	rsync -az article/figures article/fonts $(REMOTE):$(REMOTE_DIR)/article/
 	ssh $(REMOTE) 'cd $(REMOTE_DIR)/presentation && \
