@@ -13,10 +13,11 @@ article/            Итоговая научная статья по гайду
   article.tex       главный документ, собирается в build/article.pdf
   figures/          графики расчётов из ноутбука
   fonts/            CMU Unicode (cm-unicode), нужны XeLaTeX'у
-presentation/       Финальная презентация на 5 минут с заметками докладчика
+presentation/       Honey_v10.pptx — текущая презентация (16 слайдов + 23 приложения, заметки внутри);
+                    final_presentation.tex, notes_content.tex, speaker_notes.tex — прежняя LaTeX-версия (v9)
 review/             Обзор отчёта GTAIC Top-40 по импортёрам мёда (Beamer)
 analysis/           Воспроизводимый ноутбук final_project.ipynb и таблицы
-scripts/            Расчётный конвейер reproduce_analysis.py и сборка ноутбука
+scripts/            Расчётный конвейер reproduce_analysis.py, сборка ноутбука и заметок из pptx
 pdf/                Скомпилированные PDF для просмотра прямо на GitHub
 build/              Артефакты сборки LaTeX (PDF хранятся в git)
 data/raw/           Исходные CSV-выгрузки OEC
@@ -29,21 +30,24 @@ Makefile            Сборка статьи, презентаций, PDF и б
 
 ## Готовые документы
 
-- [Статья (PDF)](pdf/article.pdf) - итоговый отчёт по гайду LMS.
-- [Финальная презентация (PDF)](pdf/final_presentation.pdf) - 14 слайдов на 5 минут. В финале сравниваются два формата поставки мёда и описаны условия пилота.
-- [Заметки докладчика (PDF)](pdf/speaker_notes.pdf) - полный текст устного выступления и пояснения к графикам.
+- [Статья (PDF)](pdf/article.pdf) - итоговый отчёт по гайду LMS, 29 с.
+- [Презентация (PDF)](pdf/final_presentation.pdf) - Honey_v10: 16 слайдов на 5 минут и 23 слайда приложения.
+- [Презентация (PPTX)](presentation/Honey_v10.pptx) - исходник Honey_v10 с заметками докладчика.
+- [Заметки докладчика (PDF)](pdf/speaker_notes.pdf) - текст выступления по 16 основным слайдам.
 - [Обзор отчёта GTAIC (PDF)](pdf/obzor_gtaic_top40_honey_slides.pdf) - сопоставление GTAIC с расчётами BACI.
 - [Ноутбук с расчётами](analysis/final_project.ipynb) - данные OEC/BACI и World Bank WDI, кластеризация, гравитационная и панельная модели, стоимость доступа.
 
 ## Сборка
 
 ```bash
-make            # собрать статью, обе презентации и заметки докладчика в build/
+make            # статья, обзор GTAIC, презентация и заметки в build/
 make pdf        # собрать документы и скопировать PDF в pdf/
 make article    # только статью -> build/article.pdf
 make slides     # только обзор GTAIC -> build/obzor_gtaic_top40_honey_slides.pdf
-make presentation # только финальную презентацию -> build/final_presentation.pdf
-make notes      # только заметки докладчика -> build/speaker_notes.pdf
+make presentation # pptx -> build/final_presentation.pdf (нужен LibreOffice Impress)
+make notes      # заметки из pptx -> build/speaker_notes.pdf
+make presentation-v9 # прежняя LaTeX-презентация -> build/final_presentation_v9.pdf
+make notes-v9   # заметки прежней LaTeX-версии -> build/speaker_notes_v9.pdf
 make db         # добавить новые CSV из data/raw/ в базу
 make clean      # убрать временные файлы LaTeX
 ```
